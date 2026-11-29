@@ -1,0 +1,94 @@
+# Source repository: keep local archives and generated evidence out of Git.
+# Based on https://github.com/github/gitignore (Python and macOS templates).
+
+# Only publish the documented project roots. Adding a new root requires review.
+/*
+!/*.md
+!/.gitignore
+!/work/
+!/视频解析笔记/
+!/客户端素材/
+
+# Keep the resource checksum index required by work/tools/extract_all.
+/客户端素材/*
+!/客户端素材/来源索引.tsv
+
+# Publish source, editable data, research text, and documentation.
+/work/*
+!/work/server/
+!/work/tools/
+!/work/patches/
+!/work/tests/
+!/work/data/
+!/work/docs/
+!/work/research/
+!/work/decompiled/
+!/work/run.sh
+!/work/run_original.sh
+
+# Retain manual reverse-engineering records, not decompiler output.
+/work/decompiled/*
+!/work/decompiled/mapping.tsv
+!/work/decompiled/method_issues.tsv
+
+# Large, reproducible research frames and generated test screenshots.
+/work/research/**/frames/
+/work/research/**/*.png
+/work/research/**/*.jpg
+/work/research/**/*.jpeg
+/work/tests/**/screens/
+/work/docs/*.png
+
+# Third-party binaries, original clients, and media are prepared locally.
+*.jar
+*.class
+*.exe
+*.zip
+*.tar
+*.gz
+*.dmg
+*.mp4
+*.mkv
+*.webm
+*.mov
+
+# Databases, saves, logs, and temporary outputs.
+*.db
+*.db-*
+*.sqlite
+*.sqlite3
+*.sqlite3-*
+*.building
+*.log
+*.pid
+*.tmp
+*.bak
+
+# Python environments and caches.
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+
+# Credentials and local configuration.
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.jks
+*.keystore
+.agents/
+.codex/
+
+# Editor and operating-system files.
+.idea/
+.vscode/
+.DS_Store
+._*
+Thumbs.db
+Desktop.ini

@@ -1,0 +1,144 @@
+#!/usr/bin/env python3
+"""Extract the archived 240×320 MIDlet, including engine-readable resource headers."""
+import csv
+import hashlib
+import json
+import os
+import re
+import struct
+import zlib
+from collections import Counter
+from pathlib import Path
+from zipfile import ZipFile
+
+work = Path(__file__).resolve().parents[1]
+project = Path(os.environ.get('POCKET_PROJECT', work.parent))
+original = project / '随手口袋.jar'
+png = b'\x89PNG\r\n\x1a\n'
+
+
+def digest(data):
+    return hashlib.sha256(data).hexdigest()
+
+
+def write(name, data):
+    path = work / name
+    path.parent.mkdir(parents=True, exist_ok=True)
+    path.write_bytes(data)
+
+
+def write_json(name, obj):
+    write(name, (json.dumps(obj, ensure_ascii=False, indent=2) + '\n').encode())
+
+
+def unscramble(raw):
+    # O0O0O.O0OOOOO, called with length modulo 256.
+    return bytes((raw[0] ^ (len(raw) & 255),)) + bytes(a ^ b for a, b in zip(raw, raw[1:]))
+
+
+def sprite(raw):
+    width, height, groups = raw[2], raw[3], raw[6]
+    starts = list(raw[7:8 + groups])
+    seq = raw[8 + groups:8 + groups + starts[-1]]
+    offset = 8 + groups + len(seq)
+    sheet_w, sheet_h = struct.unpack_from('>II', raw, offset + 16)
+    if (raw[offset:offset + 8] != png or not width or not height or
+            sheet_h != height or sheet_w % width or starts != sorted(starts) or starts[0]):
+        raise ValueError('invalid CHJ descriptors')
+    groups_out = []
+    for i, j in zip(starts, starts[1:]):
+        frames = []
+        for code in seq[i:j]:
+            if code == 255:
+                frames.append(None)
+                continue
+            col = code & 127
+            if col >= sheet_w // width:
+                raise ValueError('CHJ references missing sheet column')
+            frames.append(dict(column=col, mirror_x=bool(code & 128)))
+        groups_out.append(frames)
+    meta = dict(png_offset=offset, prefix_hex=raw[:2].hex(), unused_4_5=raw[4:6].hex(),
+                cell_width=width, cell_height=height, sheet_columns=sheet_w // width,
+                sequence_offsets=starts, sequence_hex=seq.hex(), actions=groups_out,
+                world_draw_left_from_x=8-width//2, world_draw_top_from_y=-height)
+    return raw[offset:], meta
+
+
+def tileset(raw):
+    frames = (raw[2] & 15) + 1
+    offset = 4 + 20 * frames
+    if raw[offset:offset + 8] != png:
+        raise ValueError('invalid TIJ header')
+    width, height = struct.unpack_from('>II', raw, offset + 16)
+    tables = [list(raw[i:i+20]) for i in range(4, offset, 20)]
+    if height < 8 or any(col * 8 + 8 > width for row in tables for col in row):
+        raise ValueError('TIJ references missing subtile')
+    return raw[offset:], dict(png_offset=offset, prefix_hex=raw[:2].hex(), flags=raw[2],
+                              unused_3=raw[3], phase_tick_divisor=2 if raw[2] & 16 else 4,
+                              subtile_width=8, subtile_height=8, tile_width=16, tile_height=16,
+                              quadrant_lookup_by_phase=tables)
+
+
+with (project / '客户端素材/来源索引.tsv').open(encoding='utf-8') as source:
+    index = {r['包内路径']: r['PNG SHA256'] for r in csv.DictReader(source, delimiter='\t')
+             if r['来源包'] == 'kdjl-240x320.jar'}
+
+entries = []
+with ZipFile(original) as archive:
+    for member in archive.infolist():
+        if member.is_dir():
+            continue
+        name = member.filename
+        if name.startswith('/') or '..' in Path(name).parts:
+            raise ValueError(name)
+        raw = archive.read(member)
+        write('extracted/' + name, raw)
+        entry = dict(path=name, size=len(raw), sha256=digest(raw))
+        if name in index:
+            meta = None
+            if name.endswith('.chj'):
+                data, meta = sprite(raw)
+                evidence = 'O0O0OO.java:16–42,63–100'
+            elif name.endswith('.tij'):
+                data, meta = tileset(raw)
+                evidence = 'OO00OO.java:221–229; O0.java:19–41,98–106'
+            elif raw.startswith(png):
+                data = raw
+                evidence = 'original PNG signature at byte 0'
+            else:
+                data = unscramble(raw)
+                evidence = 'OO00OO.java:162; O0O0O.java:487,1279–1286'
+            if not data.startswith(png) or digest(data) != index[name]:
+                raise ValueError(f'{name} decoded PNG differs from archived digest')
+            write('assets/' + name + '.png', data)
+            if meta is not None:
+                write_json('assets/' + name + '.json', meta)
+                entry['descriptor'] = 'assets/' + name + '.json'
+            entry.update(format='PNG', evidence=evidence, decoded_sha256=digest(data))
+        elif re.fullmatch(r'd/\d+\.(?:dat|tij)[1-9]', name):
+            if len(raw) != int.from_bytes(raw[:4], 'big') or (len(raw)-8) % 3:
+                raise ValueError(f'{name} invalid length')
+            if zlib.crc32(b'PLTE' + raw[4:-4]) != int.from_bytes(raw[-4:], 'big'):
+                raise ValueError(f'{name} invalid PLTE CRC')
+            write_json('assets/' + name + '.json', [raw[i:i+3].hex() for i in range(4,len(raw)-4,3)])
+            entry.update(format='RGB palette', evidence='O0.java:26–31; OO00OO.java:158–196')
+        elif name.startswith('t/') or name == 'csys/ver.dat':
+            data = unscramble(raw)
+            decoded = data.decode('utf-8')
+            write('assets/' + name + '.txt', data)
+            write_json('assets/' + name + '.json', dict(first_byte=data[0], text=decoded))
+            # Replace only the prior extractor's byte-for-byte matching truncated output.
+            partial = work / 'assets' / (name + '.partial.txt')
+            if partial.is_file() and partial.read_bytes() == data[1:]:
+                partial.unlink()
+            entry.update(format='UTF-8', decoded_sha256=digest(data),
+                         evidence='O0O0O.java:431,1233,1279–1286; OO00OO.java:114; O000O0O.java:113')
+        elif name.endswith('.class'):
+            entry.update(format='Java class', evidence=raw[:4].hex())
+        else:
+            entry.update(format='manifest' if name.endswith('.MF') else 'unresolved',evidence='raw member')
+        entries.append(entry)
+counts = dict(Counter(r['format'] for r in entries))
+write_json('docs/assets_manifest.json', dict(jar_sha256=digest(original.read_bytes()), count=len(entries),
+                                           counts=counts, files=entries))
+print(len(entries), counts)

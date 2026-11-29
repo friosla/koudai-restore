@@ -1,0 +1,7 @@
+#!/bin/sh
+set -eu
+cd "$(dirname "$0")/.."
+./tools/extract_all
+./tools/decompile
+sh patches/wma_stub/build.sh
+python3 patches/build_local.py

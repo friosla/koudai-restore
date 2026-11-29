@@ -1,0 +1,230 @@
+[
+  {
+    "id": "2101",
+    "source": "work/research/闪光镇/map_layouts.md:20",
+    "scene": "hut",
+    "x": 0,
+    "y": 8,
+    "dest": "east",
+    "arrival": [
+      5,
+      5
+    ]
+  },
+  {
+    "id": "2102",
+    "source": "work/research/闪光镇/map_layouts.md:29",
+    "scene": "east",
+    "x": 4,
+    "y": 5,
+    "dest": "hut",
+    "arrival": [
+      1,
+      8
+    ]
+  },
+  {
+    "id": "2111",
+    "source": "work/research/闪光镇/map_layouts.md:29",
+    "scene": "east",
+    "x": 0,
+    "y": 9,
+    "dest": "market",
+    "arrival": [
+      17,
+      14
+    ]
+  },
+  {
+    "id": "2112",
+    "source": "work/research/闪光镇/map_layouts.md:45",
+    "scene": "market",
+    "x": 18,
+    "y": 14,
+    "dest": "east",
+    "arrival": [
+      1,
+      9
+    ]
+  },
+  {
+    "id": "2121",
+    "source": "work/research/闪光镇/map_layouts.md:45",
+    "scene": "market",
+    "x": 5,
+    "y": 19,
+    "dest": "school",
+    "arrival": [
+      16,
+      2
+    ]
+  },
+  {
+    "id": "2122",
+    "source": "work/research/闪光镇/map_layouts.md:62",
+    "scene": "school",
+    "x": 15,
+    "y": 2,
+    "dest": "market",
+    "arrival": [
+      6,
+      19
+    ]
+  },
+  {
+    "id": "2131",
+    "source": "work/research/闪光镇/map_layouts.md:62",
+    "scene": "school",
+    "x": 9,
+    "y": 17,
+    "dest": "wild",
+    "arrival": [
+      8,
+      1
+    ]
+  },
+  {
+    "id": "2132",
+    "source": "work/research/闪光镇/map_layouts.md:79",
+    "scene": "wild",
+    "x": 7,
+    "y": 1,
+    "dest": "school",
+    "arrival": [
+      10,
+      17
+    ]
+  },
+  {
+    "id": "2141",
+    "source": "work/research/闪光镇/map_layouts.md:45",
+    "scene": "market",
+    "x": 5,
+    "y": 0,
+    "dest": "north",
+    "arrival": [
+      7,
+      14
+    ]
+  },
+  {
+    "id": "2142",
+    "source": "work/research/闪光镇/map_layouts.md:91",
+    "scene": "north",
+    "x": 6,
+    "y": 14,
+    "dest": "market",
+    "arrival": [
+      6,
+      0
+    ]
+  },
+  {
+    "id": "2151",
+    "source": "work/research/闪光镇/map_layouts.md:105",
+    "scene": "mayor",
+    "x": 7,
+    "y": 19,
+    "dest": "ruins",
+    "arrival": [
+      5,
+      5
+    ]
+  },
+  {
+    "id": "2152",
+    "source": "work/research/闪光镇/map_layouts.md:29",
+    "scene": "ruins",
+    "x": 4,
+    "y": 5,
+    "dest": "mayor",
+    "arrival": [
+      8,
+      19
+    ]
+  },
+  {
+    "id": "2161",
+    "source": "work/research/闪光镇/map_layouts.md:29",
+    "scene": "ruins",
+    "x": 14,
+    "y": 8,
+    "dest": "road",
+    "arrival": [
+      2,
+      10
+    ]
+  },
+  {
+    "id": "2162",
+    "source": "work/research/闪光镇/map_layouts.md:116",
+    "scene": "road",
+    "x": 1,
+    "y": 10,
+    "dest": "ruins",
+    "arrival": [
+      13,
+      8
+    ]
+  },
+  {
+    "id": "2171",
+    "source": "work/research/闪光镇/map_layouts.md:116",
+    "scene": "road",
+    "x": 5,
+    "y": 1,
+    "dest": "plaza",
+    "arrival": [
+      15,
+      12
+    ]
+  },
+  {
+    "id": "2172",
+    "source": "work/research/闪光镇/map_layouts.md:130",
+    "scene": "plaza",
+    "x": 14,
+    "y": 12,
+    "dest": "road",
+    "arrival": [
+      6,
+      1
+    ]
+  },
+  {
+    "id": "2181",
+    "source": "work/research/闪光镇/map_layouts.md:130",
+    "scene": "plaza",
+    "x": 0,
+    "y": 7,
+    "dest": "business",
+    "arrival": [
+      13,
+      7
+    ]
+  },
+  {
+    "id": "2182",
+    "source": "work/research/闪光镇/map_layouts.md:72",
+    "scene": "business",
+    "x": 14,
+    "y": 7,
+    "dest": "plaza",
+    "arrival": [
+      1,
+      7
+    ]
+  },
+  {
+    "id": "2191",
+    "source": "work/research/闪光镇/map_layouts.md:29",
+    "scene": "ruins",
+    "x": 0,
+    "y": 9,
+    "dest": "market",
+    "arrival": [
+      17,
+      14
+    ]
+  }
+]

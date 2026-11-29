@@ -1,0 +1,118 @@
+{
+  "source": "【占位】OO00OO.O0000:211-300, O00OOO0:2088-2125; OO0O0O.OO00:333-430",
+  "field": {
+    "name": "【占位】试炼场",
+    "size": [
+      21,
+      25
+    ],
+    "tileset": 1,
+    "palette": [
+      1,
+      0,
+      1
+    ],
+    "blocks": [
+      [
+        5,
+        10
+      ]
+    ],
+    "decor": [
+      [
+        5,
+        10,
+        0
+      ],
+      [
+        6,
+        9,
+        64
+      ],
+      [
+        8,
+        9,
+        128
+      ],
+      [
+        8,
+        10,
+        129
+      ]
+    ],
+    "portal": [
+      9,
+      10,
+      2001
+    ],
+    "destination": "room",
+    "arrival": [
+      4,
+      5
+    ],
+    "building": {
+      "origin": [
+        9,
+        3
+      ],
+      "atlas": 0,
+      "columns": 5,
+      "rows": 5
+    }
+  },
+  "room": {
+    "name": "【占位】驿站",
+    "size": [
+      10,
+      11
+    ],
+    "tileset": 3,
+    "palette": [
+      2,
+      0,
+      2
+    ],
+    "blocks": [
+      [
+        2,
+        3
+      ]
+    ],
+    "decor": [
+      [
+        2,
+        3,
+        3
+      ],
+      [
+        3,
+        4,
+        67
+      ],
+      [
+        5,
+        4,
+        130
+      ]
+    ],
+    "portal": [
+      5,
+      5,
+      2002
+    ],
+    "destination": "field",
+    "arrival": [
+      7,
+      10
+    ],
+    "building": {
+      "origin": [
+        1,
+        1
+      ],
+      "atlas": 2,
+      "columns": 5,
+      "rows": 4
+    }
+  }
+}

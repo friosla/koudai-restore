@@ -1,0 +1,11 @@
+#!/bin/sh
+# Independent cold RMS; preserve earlier captures for review.
+set -eu
+cd "$(dirname "$0")/.."
+mkdir -p build captures/screens
+out=$(mktemp -d "$PWD/captures/screens/entry-XXXXXX")
+export RMS_HOME
+RMS_HOME=$(mktemp -d "$PWD/build/rms-entry-XXXXXX")
+printf 'Screens: %s\nRMS: %s\n' "$out" "$RMS_HOME"
+./run.sh "$out" 53 -6 -6 wait=2300 51 -6 -6 -6 wait=1450 -6 -6 text=阿晴 command=确定 wait=1300 -4 -4 -2 -3 -1 49 -7 57 >"$out/session.log" 2>&1 || { cat "$out/session.log"; exit 1; }
+cat "$out/session.log"

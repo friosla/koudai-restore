@@ -1,0 +1,16 @@
+[
+  {
+    "id": "pig",
+    "source": "work/research/闪光镇/npc_roster.tsv:20",
+    "name": "跳跳猪",
+    "sprite": 117,
+    "palette": "【待核】"
+  },
+  {
+    "id": "mantis",
+    "source": "【平衡】闪光镇普通玩家曲线，独立于录像角色面板和伤害",
+    "name": "螳螂",
+    "sprite": 5119,
+    "palette": ""
+  }
+]

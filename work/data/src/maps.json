@@ -1,0 +1,277 @@
+[
+  {
+    "id": "hut",
+    "source": "work/research/闪光镇/map_layouts.md:20",
+    "name": "时光小屋",
+    "w": 11,
+    "h": 13,
+    "tileset": 4,
+    "buildings": [
+      [
+        2,
+        1,
+        16,
+        4,
+        2
+      ]
+    ],
+    "layout_source": "【推测】按取证相对方位重构格位、建筑和碰撞；广场仅录得局部"
+  },
+  {
+    "id": "east",
+    "source": "work/research/闪光镇/map_layouts.md:29",
+    "name": "闪光镇东路",
+    "w": 15,
+    "h": 13,
+    "tileset": 3,
+    "buildings": [
+      [
+        1,
+        1,
+        0,
+        5,
+        4
+      ],
+      [
+        9,
+        1,
+        128,
+        5,
+        4
+      ]
+    ],
+    "layout_source": "【推测】按取证相对方位重构格位、建筑和碰撞；广场仅录得局部"
+  },
+  {
+    "id": "market",
+    "source": "work/research/闪光镇/map_layouts.md:45",
+    "name": "光芒市场",
+    "w": 20,
+    "h": 20,
+    "tileset": 3,
+    "buildings": [
+      [
+        12,
+        1,
+        128,
+        5,
+        4
+      ],
+      [
+        13,
+        8,
+        0,
+        5,
+        4
+      ],
+      [
+        1,
+        5,
+        64,
+        3,
+        2
+      ]
+    ],
+    "layout_source": "【推测】按取证相对方位重构格位、建筑和碰撞；广场仅录得局部"
+  },
+  {
+    "id": "school",
+    "source": "work/research/闪光镇/map_layouts.md:62",
+    "name": "宠物学校",
+    "w": 18,
+    "h": 18,
+    "tileset": 4,
+    "buildings": [
+      [
+        2,
+        1,
+        64,
+        7,
+        2
+      ],
+      [
+        4,
+        7,
+        65,
+        3,
+        2
+      ],
+      [
+        10,
+        7,
+        65,
+        3,
+        2
+      ]
+    ],
+    "layout_source": "【推测】按取证相对方位重构格位、建筑和碰撞；广场仅录得局部"
+  },
+  {
+    "id": "wild",
+    "source": "work/research/闪光镇/map_layouts.md:79",
+    "name": "原野怪区",
+    "w": 13,
+    "h": 15,
+    "tileset": 3,
+    "buildings": [
+      [
+        0,
+        3,
+        40,
+        2,
+        4
+      ],
+      [
+        10,
+        5,
+        40,
+        2,
+        4
+      ]
+    ],
+    "layout_source": "【推测】按取证相对方位重构格位、建筑和碰撞；广场仅录得局部"
+  },
+  {
+    "id": "north",
+    "source": "work/research/闪光镇/map_layouts.md:91",
+    "name": "闪光镇北",
+    "w": 13,
+    "h": 16,
+    "tileset": 3,
+    "buildings": [
+      [
+        1,
+        1,
+        40,
+        3,
+        4
+      ],
+      [
+        8,
+        1,
+        40,
+        3,
+        4
+      ]
+    ],
+    "layout_source": "【推测】按取证相对方位重构格位、建筑和碰撞；广场仅录得局部"
+  },
+  {
+    "id": "mayor",
+    "source": "work/research/闪光镇/map_layouts.md:105",
+    "name": "罗克萨斯家",
+    "w": 15,
+    "h": 20,
+    "tileset": 4,
+    "buildings": [
+      [
+        1,
+        1,
+        64,
+        6,
+        3
+      ],
+      [
+        11,
+        8,
+        65,
+        3,
+        2
+      ]
+    ],
+    "layout_source": "【推测】按取证相对方位重构格位、建筑和碰撞；广场仅录得局部"
+  },
+  {
+    "id": "ruins",
+    "source": "work/research/闪光镇/map_layouts.md:29",
+    "name": "后闪光镇东路",
+    "w": 15,
+    "h": 13,
+    "tileset": 3,
+    "buildings": [
+      [
+        1,
+        1,
+        0,
+        5,
+        4
+      ],
+      [
+        9,
+        1,
+        88,
+        4,
+        2
+      ]
+    ],
+    "layout_source": "【推测】按取证相对方位重构格位、建筑和碰撞；广场仅录得局部"
+  },
+  {
+    "id": "road",
+    "source": "work/research/闪光镇/map_layouts.md:116",
+    "name": "通往闪光平原",
+    "w": 11,
+    "h": 14,
+    "tileset": 3,
+    "buildings": [
+      [
+        3,
+        1,
+        64,
+        4,
+        3
+      ]
+    ],
+    "layout_source": "【推测】按取证相对方位重构格位、建筑和碰撞；广场仅录得局部"
+  },
+  {
+    "id": "plaza",
+    "source": "work/research/闪光平原/map_layouts.md:37",
+    "name": "闪耀广场",
+    "w": 25,
+    "h": 14,
+    "tileset": 3,
+    "buildings": [
+      [
+        3,
+        1,
+        128,
+        5,
+        4
+      ],
+      [
+        16,
+        1,
+        0,
+        5,
+        4
+      ]
+    ],
+    "layout_source": "【推测】按取证相对方位重构格位、建筑和碰撞；广场仅录得局部"
+  },
+  {
+    "id": "business",
+    "source": "work/research/闪光平原/map_layouts.md:72",
+    "name": "商业区",
+    "w": 15,
+    "h": 14,
+    "tileset": 3,
+    "buildings": [
+      [
+        2,
+        1,
+        64,
+        4,
+        3
+      ],
+      [
+        8,
+        1,
+        0,
+        5,
+        3
+      ]
+    ],
+    "layout_source": "【推测】按取证相对方位重构格位、建筑和碰撞；广场仅录得局部"
+  }
+]

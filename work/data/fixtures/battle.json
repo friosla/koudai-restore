@@ -1,0 +1,15 @@
+{
+  "source": "【占位】O0OOOOO.OO0O00:805-871, O0O00O:579-740, O000O0.OO0000O:17-34, 93-103",
+  "foe": "【占位】试炼兽",
+  "pet": "【占位】伙伴",
+  "hp": 30,
+  "damage": {
+    "attack": 7,
+    "skill": 11,
+    "auto": 12,
+    "pet": 3
+  },
+  "skill": "【占位】星火",
+  "pet_sprite": 105,
+  "foe_sprite": 106
+}

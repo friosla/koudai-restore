@@ -1,0 +1,17 @@
+原名	职责	依据（decompiled/vineflower）
+Heart	MIDlet 生命周期与原版显示入口	Heart.startApp(), Heart.java:21–26
+O0O0O	主 Canvas、主循环、输入、资源与配置	O0O0O.run(), O0O0O.java:1044–1161；paint(), 133–157
+O0OOOO	活动界面接口	O0OOOO.java；调用点 O0O0O.run(), O0O0O.java:1112–1131
+O000O0O	标题、登录、选服、选角界面	O000O0O.java:297,407,528,560,742
+OO0O	全局消息/菜单与叠加层	OO0O.java:116,315–338,481–509
+OOO00	可滚动菜单/弹窗文本与选项渲染	OOO00.O0O0O0(Graphics), OOO00.java:46,214,471–552
+OO00OO	地图数据装载、格子、实体与剧情指令	OO00OO.O0000(byte[]), OO00OO.java:211–335；O0O0O0(), 1240–1384
+OO0O0O	场景实体、角色资源及移动	OO0O0O.java:63–110,287–332,350–449,560–590
+O0O0OO	角色精灵表、帧序列与动作绘制	O0O0OO.java:16–43,63–100
+O0	自动拼接地形瓦片	O0.java:19–38,98–106
+O0OOOOO	战斗指令、战斗场景渲染	O0OOOOO.java:34,332–376,579–628
+O00O00	连接方式与服务器列表引导	O00O00.O0O000(int), O00O00.java:43–66,93–105
+OOO0O0	主网络会话，可经 Socket 或 HTTP	OOO0O0.java:226–249,434–436,612–670
+O00OOOO	HTTP 取回数据、超时与事件入队	O00OOOO.java:32–55,144–148,291–316
+O0O000	独立 RMS 仓库 imkdjl02	O0O000.java:374–403,418–456
+O00OO0O	摄像采集及照片上传	O00OO0O.java:32,170–183

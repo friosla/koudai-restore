@@ -1,0 +1,2904 @@
+{
+  "jar_sha256": "7dddaaca43354863e7d749d1fde7860fa97a8eb3c236eaa1eda5333c99061f2a",
+  "count": 344,
+  "counts": {
+    "manifest": 1,
+    "Java class": 46,
+    "PNG": 267,
+    "RGB palette": 26,
+    "UTF-8": 4
+  },
+  "files": [
+    {
+      "path": "META-INF/MANIFEST.MF",
+      "size": 319,
+      "sha256": "607bef6070718c7d368a5a69fe9e185838c090675819984f56f5367bc2b39fbf",
+      "format": "manifest",
+      "evidence": "raw member"
+    },
+    {
+      "path": "O000O0.class",
+      "size": 3397,
+      "sha256": "749f42763c2ab6d444f3da99c7682c0eb361f4292572fc57a63c555b0b139326",
+      "format": "Java class",
+      "evidence": "cafebabe"
+    },
+    {
+      "path": "O0O0O.class",
+      "size": 26383,
+      "sha256": "7ef9e46f5646eb8e6011a9f753c51df28bf16be9609c96d82f170730a215ede8",
+      "format": "Java class",
+      "evidence": "cafebabe"
+    },
+    {
+      "path": "O000O0O.class",
+      "size": 14727,
+      "sha256": "8dd80a98393c4bc95522693d91994a811399905618e22cd30decabbd897a7530",
+      "format": "Java class",
+      "evidence": "cafebabe"
+    },
+    {
+      "path": "O0OOOO.class",
+      "size": 206,
+      "sha256": "5569f94699822675c430313d14d82b9d79f72c4254315a7a02fa7526fb8360b4",
+      "format": "Java class",
+      "evidence": "cafebabe"
+    },
+    {
+      "path": "O0O00OO.class",
+      "size": 348,
+      "sha256": "7f3740d21b0c06ea8b9155fc901fe3da8cfc411ec7f7d088f5a6246863a85f35",
+      "format": "Java class",
+      "evidence": "cafebabe"
+    },
+    {
+      "path": "OO0O.class",
+      "size": 18463,
+      "sha256": "c467af7d867429cdbe399dcb5124453831394946a8178b190e442b09237bc6fb",
+      "format": "Java class",
+      "evidence": "cafebabe"
+    },
+    {
+      "path": "O00O0.class",
+      "size": 2250,
+      "sha256": "2e5a976ed4f3922a14bed1c5810378c62fa524a29d840bc9db24d4dda971539f",
+      "format": "Java class",
+      "evidence": "cafebabe"
+    },
+    {
+      "path": "OOO00O.class",
+      "size": 2215,
+      "sha256": "fe64784935177530ac80c85d01597a28f0ac4e7b3333515b2d4462c1d402c634",
+      "format": "Java class",
+      "evidence": "cafebabe"
+    },
+    {
+      "path": "O0O00O.class",
+      "size": 101,
+      "sha256": "4f17ca25f8abd3f10b72017a2d91b617fa09f2c97f9f8982fe6126df9aebcd14",
+      "format": "Java class",
+      "evidence": "cafebabe"
+    },
+    {
+      "path": "OOO0O0.class",
+      "size": 13882,
+      "sha256": "24a27979ff7f8e1c684c55883ed65cd233ca39fe94640e6ecda0d18a02e459cd",
+      "format": "Java class",
+      "evidence": "cafebabe"
+    },
+    {
+      "path": "O0O0OO.class",
+      "size": 4111,
+      "sha256": "440afc907f273b73c199d16b7bbae726ac3949f13553521b65733434776f55d5",
+      "format": "Java class",
+      "evidence": "cafebabe"
+    },
+    {
+      "path": "O00O00O.class",
+      "size": 7676,
+      "sha256": "46c4ee93b460e8ff535bb9c3d75f119386a45e9f9cc7c55be530bb8e9068eb5e",
+      "format": "Java class",
+      "evidence": "cafebabe"
+    },
+    {
+      "path": "O00000O.class",
+      "size": 1343,
+      "sha256": "094066cfe8273594db1a80c6184bb1f0f2e2e5bf2fde8b39acf2e5a08c3034e1",
+      "format": "Java class",
+      "evidence": "cafebabe"
+    },
+    {
+      "path": "OOOOO0.class",
+      "size": 5272,
+      "sha256": "37f12802ed3532602633b933c99ef64fba537ef60796ae3bce774353f42b40a8",
+      "format": "Java class",
+      "evidence": "cafebabe"
+    },
+    {
+      "path": "O0O000.class",
+      "size": 9268,
+      "sha256": "38827e783a8de94734701cf0d26c6834ac2a8e57414a88ce45cad3cbe9897afe",
+      "format": "Java class",
+      "evidence": "cafebabe"
+    },
+    {
+      "path": "OO0O00.class",
+      "size": 4388,
+      "sha256": "534dd0b1681a7993f5ff6b4a9251ba627382e02f516c175ac5ab6fa5559e2366",
+      "format": "Java class",
+      "evidence": "cafebabe"
+    },
+    {
+      "path": "O000OO.class",
+      "size": 9216,
+      "sha256": "ad4207c2b1aa736d7a895ad627440c72c413273e6deb934ad0b7ebb510173e32",
+      "format": "Java class",
+      "evidence": "cafebabe"
+    },
+    {
+      "path": "OO0000O.class",
+      "size": 10992,
+      "sha256": "35034e059fca2501b13139eb27481e385601afe061f3a5b2796209e2b6655bac",
+      "format": "Java class",
+      "evidence": "cafebabe"
+    },
+    {
+      "path": "OOO0OO.class",
+      "size": 16870,
+      "sha256": "638d6c2ed38c61640f4c79369d7b63287234989832fb6d32af0d85364da9cae9",
+      "format": "Java class",
+      "evidence": "cafebabe"
+    },
+    {
+      "path": "OO0O0O.class",
+      "size": 10206,
+      "sha256": "4ceb8950e030d364897a17721878b7efaefb37269a409b40fd1a5a98470dc1f2",
+      "format": "Java class",
+      "evidence": "cafebabe"
+    },
+    {
+      "path": "OOOOO.class",
+      "size": 2476,
+      "sha256": "e7eabc775d98500707a7ad4536df58aeaf8778d955e8758656746ed2f272a33e",
+      "format": "Java class",
+      "evidence": "cafebabe"
+    },
+    {
+      "path": "OOO00.class",
+      "size": 10909,
+      "sha256": "88bff46f1e54ea48b5a5161f3eaa3a869fb8d4185b684a7a767299ca581118ec",
+      "format": "Java class",
+      "evidence": "cafebabe"
+    },
+    {
+      "path": "OO00OO.class",
+      "size": 35925,
+      "sha256": "b0cb00c2b51c59d7c9d5cfed09b82480f9a743d6eab1fa435730d0fa754b6c46",
+      "format": "Java class",
+      "evidence": "cafebabe"
+    },
+    {
+      "path": "O0.class",
+      "size": 3057,
+      "sha256": "0bdb8e0c0871dbe95d53cbfb1b7cb07399ea726568aaec42b694a0d319d62967",
+      "format": "Java class",
+      "evidence": "cafebabe"
+    },
+    {
+      "path": "Heart.class",
+      "size": 963,
+      "sha256": "0a0f74ad9de03045651a5858acf241a3110f2b99ca86f4985ff995b06157dc53",
+      "format": "Java class",
+      "evidence": "cafebabe"
+    },
+    {
+      "path": "Heart2.class",
+      "size": 1367,
+      "sha256": "ca35b4cf71df279d6dfc2e7afb851903e352856b8cd80f22d4e2699710aa3baf",
+      "format": "Java class",
+      "evidence": "cafebabe"
+    },
+    {
+      "path": "OO.class",
+      "size": 5816,
+      "sha256": "e4a720f29e1029401a22a3e41661560469b1c3d8890b966dc3711853e25301b3",
+      "format": "Java class",
+      "evidence": "cafebabe"
+    },
+    {
+      "path": "O0O0O0O.class",
+      "size": 7420,
+      "sha256": "b912429effb75a85ed54d61e6315b2663ec3ebcf860dd4683aa006efcd07899a",
+      "format": "Java class",
+      "evidence": "cafebabe"
+    },
+    {
+      "path": "OOOO.class",
+      "size": 1112,
+      "sha256": "d31d157dc506831ecf640615d3615a4d808a808c7c812132879a10ea26052d8c",
+      "format": "Java class",
+      "evidence": "cafebabe"
+    },
+    {
+      "path": "O00OOO.class",
+      "size": 102,
+      "sha256": "b0e29f0cfb1e8f0338ba2bfc082a8f5e475756b51ddf7fdac0551ff7b6f2b64e",
+      "format": "Java class",
+      "evidence": "cafebabe"
+    },
+    {
+      "path": "O00OOOO.class",
+      "size": 9496,
+      "sha256": "0fb9c21967fa424c0ab1d0c246ad479a91b69f85196381c84c7555831d7cf780",
+      "format": "Java class",
+      "evidence": "cafebabe"
+    },
+    {
+      "path": "OOO0.class",
+      "size": 2583,
+      "sha256": "49d4a6e313f8cdc34a05ed44e4dafd758998f0eefbaac6939d3e2ed41c3cde78",
+      "format": "Java class",
+      "evidence": "cafebabe"
+    },
+    {
+      "path": "OOO000.class",
+      "size": 8895,
+      "sha256": "67f72fb8fbd05690ebc267c0718f3efda34e68fc154b3999de88e071316e03d9",
+      "format": "Java class",
+      "evidence": "cafebabe"
+    },
+    {
+      "path": "O00OO0.class",
+      "size": 1356,
+      "sha256": "8526094056531062409caf92d2fd6acbad1663f0fc5f3d3a0c448c23491c4d8d",
+      "format": "Java class",
+      "evidence": "cafebabe"
+    },
+    {
+      "path": "O00O.class",
+      "size": 709,
+      "sha256": "fd1c9ac0dd0507f5e1931a1ce83b462eb238c883339303a7b3fc9964b99bbd36",
+      "format": "Java class",
+      "evidence": "cafebabe"
+    },
+    {
+      "path": "O00O0OO.class",
+      "size": 102,
+      "sha256": "df67205f096f8217793d82067490b879c156d64fc82d909d67ae7cda3fdbfc60",
+      "format": "Java class",
+      "evidence": "cafebabe"
+    },
+    {
+      "path": "O00O00.class",
+      "size": 5555,
+      "sha256": "47bac6b4f6b740b4db167fc3be6c99a611187b039d0ee2edda94947d39d6cf45",
+      "format": "Java class",
+      "evidence": "cafebabe"
+    },
+    {
+      "path": "OO0O0.class",
+      "size": 7448,
+      "sha256": "c1d0ebf7aa7f603a698051d048ca5c6ef5c5ea448ab45a963ca407fd06a47681",
+      "format": "Java class",
+      "evidence": "cafebabe"
+    },
+    {
+      "path": "O0O0O0.class",
+      "size": 1664,
+      "sha256": "c6987f9b746052ebef3539ecc6515927b4f70e3681b0716798e5e99a999ce146",
+      "format": "Java class",
+      "evidence": "cafebabe"
+    },
+    {
+      "path": "OO00O.class",
+      "size": 2996,
+      "sha256": "8fa6e1573f0caa28be81618a741f37e0487d570087d0f54cb719179aa0cd99db",
+      "format": "Java class",
+      "evidence": "cafebabe"
+    },
+    {
+      "path": "O0OOOOO.class",
+      "size": 26226,
+      "sha256": "c5c39b00f4823ac0b527410189b2babb9c58705bf693521512bbfb5645bbff59",
+      "format": "Java class",
+      "evidence": "cafebabe"
+    },
+    {
+      "path": "O0O000O.class",
+      "size": 5803,
+      "sha256": "b239205fd15d30bd6629d84c1c22ef507e8c2942440647536ffceb6f7aaef9f2",
+      "format": "Java class",
+      "evidence": "cafebabe"
+    },
+    {
+      "path": "OO0OO.class",
+      "size": 2150,
+      "sha256": "e857f32394f6dda8b0e14603d1f96bca077013538d1ed3feac6fad47b74df5b5",
+      "format": "Java class",
+      "evidence": "cafebabe"
+    },
+    {
+      "path": "O0OO0O0.class",
+      "size": 7557,
+      "sha256": "624f526ded51087f7ee7859e1b83330b909573be7d14ba168d6dac6d02b7b87c",
+      "format": "Java class",
+      "evidence": "cafebabe"
+    },
+    {
+      "path": "OOOO0.class",
+      "size": 2268,
+      "sha256": "28e114bb3db603c7cde77d4cefce4035119bf4fd66a2b03fa6fe53d2c568ccca",
+      "format": "Java class",
+      "evidence": "cafebabe"
+    },
+    {
+      "path": "O00OO0O.class",
+      "size": 7048,
+      "sha256": "d8a892e52c210159a0d476fd3dddfa6ed4d336c7df1bf5949d15896811b18b85",
+      "format": "Java class",
+      "evidence": "cafebabe"
+    },
+    {
+      "path": "icon/icon2.png",
+      "size": 323,
+      "sha256": "a79e80cfbfb54b00d113b03d55d23d5f4ee9efcfcab3accac02faca6c08ad1ee",
+      "format": "PNG",
+      "evidence": "original PNG signature at byte 0",
+      "decoded_sha256": "a79e80cfbfb54b00d113b03d55d23d5f4ee9efcfcab3accac02faca6c08ad1ee"
+    },
+    {
+      "path": "icon/icon.png",
+      "size": 3242,
+      "sha256": "68bfafc08a1aea0431754ce681b4a1257aee13cd02b0180b2b52b36146706b52",
+      "format": "PNG",
+      "evidence": "original PNG signature at byte 0",
+      "decoded_sha256": "68bfafc08a1aea0431754ce681b4a1257aee13cd02b0180b2b52b36146706b52"
+    },
+    {
+      "path": "c/14.chj",
+      "size": 272,
+      "sha256": "22575d3ea861c9bd938a4a81e19c5601ff6c3cbc05da917afd29bd627ba0701b",
+      "descriptor": "assets/c/14.chj.json",
+      "format": "PNG",
+      "evidence": "O0O0OO.java:16–42,63–100",
+      "decoded_sha256": "28b4112099733fafb9e382378b77fe0bf3fb68f4669aa6c595ce444dc25778ad"
+    },
+    {
+      "path": "c/15.chj",
+      "size": 389,
+      "sha256": "a338a8541e063ac84c3d09427f6c439c195d5f1b6956279dc35577e78dca9601",
+      "descriptor": "assets/c/15.chj.json",
+      "format": "PNG",
+      "evidence": "O0O0OO.java:16–42,63–100",
+      "decoded_sha256": "41b0213bbc67da2adeed4339e0de281690a93f93907051dd5ccdce48c7cc82ae"
+    },
+    {
+      "path": "c/17.chj",
+      "size": 274,
+      "sha256": "40ed65387f66fe09677bbcefc3b4a3aae95cc02aadfa4ff303c5f47b42e5c175",
+      "descriptor": "assets/c/17.chj.json",
+      "format": "PNG",
+      "evidence": "O0O0OO.java:16–42,63–100",
+      "decoded_sha256": "331fa7d436f3a8f52d57974d0cfb9fe1e378d49f2267f5bd290a56f41f665044"
+    },
+    {
+      "path": "c/18.chj",
+      "size": 302,
+      "sha256": "676e62eb4eb38901e9604a583223b353a7cd37014bd28ddc7c904bc0d0fb9605",
+      "descriptor": "assets/c/18.chj.json",
+      "format": "PNG",
+      "evidence": "O0O0OO.java:16–42,63–100",
+      "decoded_sha256": "febdd5abb5c3d9447200f03662b7eb054f5cfe562e86cd2e541670c3f84d9540"
+    },
+    {
+      "path": "c/19.chj",
+      "size": 629,
+      "sha256": "4d9770e369b3f5f9efa1ca51e9fdd7348d6a4a17ea4b3468262656048859a336",
+      "descriptor": "assets/c/19.chj.json",
+      "format": "PNG",
+      "evidence": "O0O0OO.java:16–42,63–100",
+      "decoded_sha256": "5ab3665bc2f6241a5430da77355cd38331dfeea17d391cd4ac3fe0fef2eff890"
+    },
+    {
+      "path": "c/20.chj",
+      "size": 378,
+      "sha256": "e5a4babf1b31f93582b4b1f8b132d210696a5010292b09c02f6d6c884aa90f9f",
+      "descriptor": "assets/c/20.chj.json",
+      "format": "PNG",
+      "evidence": "O0O0OO.java:16–42,63–100",
+      "decoded_sha256": "000f094af02056294f37fc5ae2195ce76e07dd93cf9385c2c40aa5731cfc25dd"
+    },
+    {
+      "path": "c/22.chj",
+      "size": 273,
+      "sha256": "f25a628d1e67b7868c17fc779f05e85186df60b8874b1a07c5c39057468ff730",
+      "descriptor": "assets/c/22.chj.json",
+      "format": "PNG",
+      "evidence": "O0O0OO.java:16–42,63–100",
+      "decoded_sha256": "31896294f2c99d81c9c7222671923f82c27e939219878dd25db28500190af030"
+    },
+    {
+      "path": "c/23.chj",
+      "size": 634,
+      "sha256": "0248f674a5f3cdb19b9039ea646be7781629cd2f2b32b2955ab5d286fa88ef5e",
+      "descriptor": "assets/c/23.chj.json",
+      "format": "PNG",
+      "evidence": "O0O0OO.java:16–42,63–100",
+      "decoded_sha256": "653eb19bbab1374a57e9cf1d6e569c7a3660503381a6eeb79e52cc96f8996e93"
+    },
+    {
+      "path": "c/53.chj",
+      "size": 4039,
+      "sha256": "c8fa422e1f7e4249eacace647d5aea87afcb89ab5a366ee36725309baa265c4f",
+      "descriptor": "assets/c/53.chj.json",
+      "format": "PNG",
+      "evidence": "O0O0OO.java:16–42,63–100",
+      "decoded_sha256": "f06135a90682201b8317b9001b9804ea219fd4c253c67a2272b51472f5d93997"
+    },
+    {
+      "path": "c/54.chj",
+      "size": 4178,
+      "sha256": "fa12b8d1c00f2c7cd44947a096a7b738141280ed15d86edeeef0b1d84879ad7e",
+      "descriptor": "assets/c/54.chj.json",
+      "format": "PNG",
+      "evidence": "O0O0OO.java:16–42,63–100",
+      "decoded_sha256": "5932ded4c23a56d2620531b5669cb07503680c3d3b6caafd63f846252195d0b3"
+    },
+    {
+      "path": "c/56.chj",
+      "size": 440,
+      "sha256": "01b289edf720e416c1a3526f83fa5ce6aca6748d447770ad85088dacf7182491",
+      "descriptor": "assets/c/56.chj.json",
+      "format": "PNG",
+      "evidence": "O0O0OO.java:16–42,63–100",
+      "decoded_sha256": "1caef6b1896b49ce79dbfac0193ca0c1a7dcb56523656ac9ca4d753cab1db41e"
+    },
+    {
+      "path": "c/57.chj",
+      "size": 597,
+      "sha256": "41fe8f3d1863e4239d029e47ebb0316493522ff5ddfe8d81c64df995f35b797f",
+      "descriptor": "assets/c/57.chj.json",
+      "format": "PNG",
+      "evidence": "O0O0OO.java:16–42,63–100",
+      "decoded_sha256": "d0856d0e8ce2d76b2d51e1cb621884f8db0abb6a11deda58a18318f715545432"
+    },
+    {
+      "path": "c/60.chj",
+      "size": 554,
+      "sha256": "1838e1df06d40843c3dc6cedd19b913b6a5110aeba81325ccbfb2315a9b15a57",
+      "descriptor": "assets/c/60.chj.json",
+      "format": "PNG",
+      "evidence": "O0O0OO.java:16–42,63–100",
+      "decoded_sha256": "9c4be1cc629532338b5c52a0e9b7367a1a42a0b0842f07343e024c9a865001f2"
+    },
+    {
+      "path": "c/61.chj",
+      "size": 573,
+      "sha256": "6e90fb6212f65ebde8ec09008e0fad8f48b9e16e27705a29e6d22b280a91a316",
+      "descriptor": "assets/c/61.chj.json",
+      "format": "PNG",
+      "evidence": "O0O0OO.java:16–42,63–100",
+      "decoded_sha256": "54ee86c509f8df89f682d846bbcc0db32aeaa2ab675bf9cde64c96113e75ea30"
+    },
+    {
+      "path": "c/a53.chj",
+      "size": 2518,
+      "sha256": "d3475956e05ce239d128738e358e8d123a44a12b7da5a213fcc3637cb9741cdb",
+      "descriptor": "assets/c/a53.chj.json",
+      "format": "PNG",
+      "evidence": "O0O0OO.java:16–42,63–100",
+      "decoded_sha256": "0a2b24374b55bf83204392683c1bd7be723e04f1d8fd41e37536310311716ef0"
+    },
+    {
+      "path": "c/a54.chj",
+      "size": 2182,
+      "sha256": "8db05b041d91a099ebc227c841fe117fe42d0ccda780cc2a87bfcc79e6425091",
+      "descriptor": "assets/c/a54.chj.json",
+      "format": "PNG",
+      "evidence": "O0O0OO.java:16–42,63–100",
+      "decoded_sha256": "6f85c30066055377aeb40f7091acaa4b63719d55ac1ebccdf1bb3ec38c55df66"
+    },
+    {
+      "path": "c/1000.chj",
+      "size": 3462,
+      "sha256": "eca39300b4b5fbef408eaf1ab1dda0ab71aaca0877e1ba9325eb4cc51690e334",
+      "descriptor": "assets/c/1000.chj.json",
+      "format": "PNG",
+      "evidence": "O0O0OO.java:16–42,63–100",
+      "decoded_sha256": "e7d95577c118e9756f8378cb43d6f0d10c163480f7689b1e5683f6fe747722db"
+    },
+    {
+      "path": "c/1001.chj",
+      "size": 3127,
+      "sha256": "02f7bcbe32360b5d42c7648fcb36a445dbc8f1ddb797810ef9ed514d0498053b",
+      "descriptor": "assets/c/1001.chj.json",
+      "format": "PNG",
+      "evidence": "O0O0OO.java:16–42,63–100",
+      "decoded_sha256": "6a0a5ffa7e16d433d7d37c28b352d26f227c29954d3b937998db8fca5bc04b38"
+    },
+    {
+      "path": "c/1002.chj",
+      "size": 4096,
+      "sha256": "e94387cc5fc9bc9ff49b778bf27727e45b9687bee4cfabe66c23cb84110c62e1",
+      "descriptor": "assets/c/1002.chj.json",
+      "format": "PNG",
+      "evidence": "O0O0OO.java:16–42,63–100",
+      "decoded_sha256": "9d368caa19328aaf8afc10a700a694d582566d0acae35b56340f7c5aa9da6add"
+    },
+    {
+      "path": "c/1003.chj",
+      "size": 2755,
+      "sha256": "3a6eb85549dc7bd1b890c8e3072b9a3e33c58a4efce15422066a722795f645ea",
+      "descriptor": "assets/c/1003.chj.json",
+      "format": "PNG",
+      "evidence": "O0O0OO.java:16–42,63–100",
+      "decoded_sha256": "dbdc84eb4040816e86711fbc15480320a0baf9649af468d6794a5e017bd9f817"
+    },
+    {
+      "path": "c/1004.chj",
+      "size": 3923,
+      "sha256": "5099e1a58ddb254bc31c2f1e11258e59f9ded87603fe0b1e6597e96be992bdcc",
+      "descriptor": "assets/c/1004.chj.json",
+      "format": "PNG",
+      "evidence": "O0O0OO.java:16–42,63–100",
+      "decoded_sha256": "b8d953d1324f93719412f6ac84899d33cbcc69fd4490c7a4a9a7e3c08c09aefb"
+    },
+    {
+      "path": "c/1005.chj",
+      "size": 2397,
+      "sha256": "f0a80d29384cb75bc5136824d08380147f7ff43811086f251bcf85fac5d46e51",
+      "descriptor": "assets/c/1005.chj.json",
+      "format": "PNG",
+      "evidence": "O0O0OO.java:16–42,63–100",
+      "decoded_sha256": "bf5737d08141246e183d81a95a078f17d6ad688f28ceb344016dddce124e7fad"
+    },
+    {
+      "path": "c/1006.chj",
+      "size": 5858,
+      "sha256": "f958155f9d95cf2b3247647e3c9fa2beae4e5051cf494d7b9f4823137d93f173",
+      "descriptor": "assets/c/1006.chj.json",
+      "format": "PNG",
+      "evidence": "O0O0OO.java:16–42,63–100",
+      "decoded_sha256": "1faf2d47bcffdac2076d9ca73d8a34316b61a259c3e8899eda638f25d6574b6e"
+    },
+    {
+      "path": "c/1007.chj",
+      "size": 2949,
+      "sha256": "885170b0e7d34892f5651b07b377a261aaa14f313e27ca6655d275bd6ed3fa6d",
+      "descriptor": "assets/c/1007.chj.json",
+      "format": "PNG",
+      "evidence": "O0O0OO.java:16–42,63–100",
+      "decoded_sha256": "7a452c969d6168de11661a7d0f21dcd3517eac28441547c746571667f8fef57c"
+    },
+    {
+      "path": "c/1008.chj",
+      "size": 2290,
+      "sha256": "4152af2445347b5144fee7adeb647b40cd0e49928216e12df52c791751c0a062",
+      "descriptor": "assets/c/1008.chj.json",
+      "format": "PNG",
+      "evidence": "O0O0OO.java:16–42,63–100",
+      "decoded_sha256": "644b2b0a958ff92870def50ce17c4c4ac1ff5898671049e78a73d83ce189cfb9"
+    },
+    {
+      "path": "c/1009.chj",
+      "size": 2414,
+      "sha256": "82904dedf3c3d2ab1b88719bfee615eca7bf33b48973e4c0ed777e225bf6e98e",
+      "descriptor": "assets/c/1009.chj.json",
+      "format": "PNG",
+      "evidence": "O0O0OO.java:16–42,63–100",
+      "decoded_sha256": "11c9286a8b692480288d1e0476d9390821b561aa10ee758796f09515f1be0429"
+    },
+    {
+      "path": "c/1010.chj",
+      "size": 2452,
+      "sha256": "8027710626fbd3bec11aa9effcde605e735261dce2c4eecc2616cbc2d4b79bbe",
+      "descriptor": "assets/c/1010.chj.json",
+      "format": "PNG",
+      "evidence": "O0O0OO.java:16–42,63–100",
+      "decoded_sha256": "ee45ec7edc7c6d67516bf8540c253bc7b252cef7fc0d376a20a65746dee333cb"
+    },
+    {
+      "path": "c/1011.chj",
+      "size": 1937,
+      "sha256": "f7a81934ddfcbef6ab323bb2684067a531bc314c23e92e53a20992fac6b69485",
+      "descriptor": "assets/c/1011.chj.json",
+      "format": "PNG",
+      "evidence": "O0O0OO.java:16–42,63–100",
+      "decoded_sha256": "5529b66d6a51afdf7572b323202267436c309a8a7af27b7b696fb2ac321db822"
+    },
+    {
+      "path": "c/1012.chj",
+      "size": 2375,
+      "sha256": "3a974c3b120cb0a5e7d3271c547d951dcee18f4056b44c93393e49781d528001",
+      "descriptor": "assets/c/1012.chj.json",
+      "format": "PNG",
+      "evidence": "O0O0OO.java:16–42,63–100",
+      "decoded_sha256": "234511ffdbca49d77a9a33b13805966e761b5bc16ebadeada029324b49de1a67"
+    },
+    {
+      "path": "c/1013.chj",
+      "size": 7578,
+      "sha256": "8d899cb200564abdac90aafe12e1a478f58ef923e2e6457dfff26ac713ac3ff6",
+      "descriptor": "assets/c/1013.chj.json",
+      "format": "PNG",
+      "evidence": "O0O0OO.java:16–42,63–100",
+      "decoded_sha256": "a8e12f3acc2380e9f1157c983cb257a71826a815a457cae642534d277e65c99e"
+    },
+    {
+      "path": "c/1014.chj",
+      "size": 4020,
+      "sha256": "2b7b9214996a1dbe12fd6b057ef7f439c69060c8c6d1b28eb5c0689a0b66014e",
+      "descriptor": "assets/c/1014.chj.json",
+      "format": "PNG",
+      "evidence": "O0O0OO.java:16–42,63–100",
+      "decoded_sha256": "38b8b51caee52eab4bff4a6b53f64edebb8985849025be107e2eb8c407da8a47"
+    },
+    {
+      "path": "c/1015.chj",
+      "size": 188,
+      "sha256": "952234e575b94ea9ea10c031f8ace52f487815fb8b28e7c27ae117275a1c5d36",
+      "descriptor": "assets/c/1015.chj.json",
+      "format": "PNG",
+      "evidence": "O0O0OO.java:16–42,63–100",
+      "decoded_sha256": "9f197a7f6c469e2d4e0c6af05a70c9fb85633804d7e4da8b26948eb29c5c2a22"
+    },
+    {
+      "path": "c/1016.chj",
+      "size": 1005,
+      "sha256": "6e53b35430e0f1a5c3c0f414af8d749b868c4e47c2e645557e5d5f3ef041d3f5",
+      "descriptor": "assets/c/1016.chj.json",
+      "format": "PNG",
+      "evidence": "O0O0OO.java:16–42,63–100",
+      "decoded_sha256": "a1bf13e1b39427505051eaf47fee8d14d2abd30903712edacd820898dbcda8af"
+    },
+    {
+      "path": "c/1017.chj",
+      "size": 1137,
+      "sha256": "39de6f6f9167a8e53366f6627d174de81b81572e2623d9796de3fbb1acd7840b",
+      "descriptor": "assets/c/1017.chj.json",
+      "format": "PNG",
+      "evidence": "O0O0OO.java:16–42,63–100",
+      "decoded_sha256": "a5d2ecd31e77263243687c5b3d084f85d33e5c2f06d2f1f2c19c6c10f9f9442a"
+    },
+    {
+      "path": "c/1018.chj",
+      "size": 4386,
+      "sha256": "8142a6d20247b01cd03035bb6651d92bb85de2a400ea35c53850fba9c17c029f",
+      "descriptor": "assets/c/1018.chj.json",
+      "format": "PNG",
+      "evidence": "O0O0OO.java:16–42,63–100",
+      "decoded_sha256": "95977de9025e65fe232057816ade30b6a2c3df2167c1ceca93fdfa16cc95104a"
+    },
+    {
+      "path": "c/1019.chj",
+      "size": 2303,
+      "sha256": "c4b2ecc2d4f2c68d07e914e8decf002933fbe55a47fcf86aa77ccb3e0e44cd35",
+      "descriptor": "assets/c/1019.chj.json",
+      "format": "PNG",
+      "evidence": "O0O0OO.java:16–42,63–100",
+      "decoded_sha256": "ee474fd0df3341a8aa9914f8134db888a831e443c591920a439d6298a30bd79f"
+    },
+    {
+      "path": "c/1020.chj",
+      "size": 1365,
+      "sha256": "c74095fd4f3e5e403a191b9b9daed8d4f6b1796250d8ba5fc201693f3d8d9116",
+      "descriptor": "assets/c/1020.chj.json",
+      "format": "PNG",
+      "evidence": "O0O0OO.java:16–42,63–100",
+      "decoded_sha256": "e095627f3b2d1564d710eb5a95bbb64ce687ad158d704ff0a2fad07479ebb9ef"
+    },
+    {
+      "path": "c/1021.chj",
+      "size": 1008,
+      "sha256": "c9967724cd1b4d770d586ff1eb9e7f81e4af5968332aa5f8b75a76f95d011e3f",
+      "descriptor": "assets/c/1021.chj.json",
+      "format": "PNG",
+      "evidence": "O0O0OO.java:16–42,63–100",
+      "decoded_sha256": "28cef54102fa4fc8537c1e43bfa09eaf50715314e12c017f75d4e8cdecf18406"
+    },
+    {
+      "path": "c/1022.chj",
+      "size": 346,
+      "sha256": "e57206fd622cc68832c8ef62f39ad80cbbd1d3444f9fdf69ef77a493682870a4",
+      "descriptor": "assets/c/1022.chj.json",
+      "format": "PNG",
+      "evidence": "O0O0OO.java:16–42,63–100",
+      "decoded_sha256": "133412e6c647717c6ba13f025e41cd658aadb8c852df1f7b0f2460a4248b8211"
+    },
+    {
+      "path": "c/1023.chj",
+      "size": 1769,
+      "sha256": "5fa52598d3e51f4d4ab704660b5b165b1dd4da62bc4daf0e99fea80e497c22b9",
+      "descriptor": "assets/c/1023.chj.json",
+      "format": "PNG",
+      "evidence": "O0O0OO.java:16–42,63–100",
+      "decoded_sha256": "131e0ccd76c3573a38580d1c6066bc952175951e2805aaa98271119768685bf6"
+    },
+    {
+      "path": "c/1024.chj",
+      "size": 2200,
+      "sha256": "368719012adafce132772adc7056398be2dbb1addd7d7f44c1c9c3bf0e382e87",
+      "descriptor": "assets/c/1024.chj.json",
+      "format": "PNG",
+      "evidence": "O0O0OO.java:16–42,63–100",
+      "decoded_sha256": "b3aff356fe169d9b3dc76d10010469a5bae94f5dbde8b8cffe8cf509bd30e6f8"
+    },
+    {
+      "path": "c/1025.chj",
+      "size": 434,
+      "sha256": "3e1eb83bb982db9869a7494cb6c75b68f83acbb060cad07c447dfbd3d3a7a9be",
+      "descriptor": "assets/c/1025.chj.json",
+      "format": "PNG",
+      "evidence": "O0O0OO.java:16–42,63–100",
+      "decoded_sha256": "fcaf63a008901d9da33372916c9d96a41375874623721ea0ea3913db891935b2"
+    },
+    {
+      "path": "c/1026.chj",
+      "size": 1232,
+      "sha256": "2e7e15f2364bacd67ba27e43e53df71790e7e2e9ea740302b0db61556b876a0d",
+      "descriptor": "assets/c/1026.chj.json",
+      "format": "PNG",
+      "evidence": "O0O0OO.java:16–42,63–100",
+      "decoded_sha256": "089d501fa0fdfc143c7e56bd68ff1efd955ea13a087b174e5cab038336a35122"
+    },
+    {
+      "path": "c/1027.chj",
+      "size": 1983,
+      "sha256": "cd7225607f248dabd33e41f7af7742cd8a538bd3fc0ab63e0e493ebe42333746",
+      "descriptor": "assets/c/1027.chj.json",
+      "format": "PNG",
+      "evidence": "O0O0OO.java:16–42,63–100",
+      "decoded_sha256": "8fdc6de6d3952a80cbae28fdcbe710c3b4c0d2e87aae6dd60d949cc92dce7638"
+    },
+    {
+      "path": "c/1028.chj",
+      "size": 5733,
+      "sha256": "7e22321ad606385c6ce3f18d881bed0f40331f5987f86665843f98e62aaa7d87",
+      "descriptor": "assets/c/1028.chj.json",
+      "format": "PNG",
+      "evidence": "O0O0OO.java:16–42,63–100",
+      "decoded_sha256": "bc7e4ab595fc6f0fc1246f85e09d611a99b7fff691071fc0ae1dc551479c0410"
+    },
+    {
+      "path": "c/1029.chj",
+      "size": 3149,
+      "sha256": "2a0ea3e8293ca8381784fa4e0d0a9bf42cacb7b8b3d3644480b7e3a26ef9430d",
+      "descriptor": "assets/c/1029.chj.json",
+      "format": "PNG",
+      "evidence": "O0O0OO.java:16–42,63–100",
+      "decoded_sha256": "5b9c9ae51e18baf0827371183d50a83f60580af1455565359f18ab286accaab6"
+    },
+    {
+      "path": "c/1030.chj",
+      "size": 1298,
+      "sha256": "221c2dad82962ac0b7bb810f39d75bdb194e3fb7c021290a6e50fd182638070c",
+      "descriptor": "assets/c/1030.chj.json",
+      "format": "PNG",
+      "evidence": "O0O0OO.java:16–42,63–100",
+      "decoded_sha256": "9a71396ce23cef8edfdb24dc1867516da3a787531dd44c180ce03ac7eed7e8bf"
+    },
+    {
+      "path": "c/1031.chj",
+      "size": 1097,
+      "sha256": "4dbc06061ef6c6828b767ee0a9e3139237cbbe358328dddfc13bd0b6205e1531",
+      "descriptor": "assets/c/1031.chj.json",
+      "format": "PNG",
+      "evidence": "O0O0OO.java:16–42,63–100",
+      "decoded_sha256": "1c42786e3088f24e910366c521af16e86a4f18608dbc93c04db54f598ea2de7a"
+    },
+    {
+      "path": "c/1032.chj",
+      "size": 4480,
+      "sha256": "90022ab9abad69b15f4c9f440791fca8de97528aa049b7959223ab9884160c1b",
+      "descriptor": "assets/c/1032.chj.json",
+      "format": "PNG",
+      "evidence": "O0O0OO.java:16–42,63–100",
+      "decoded_sha256": "a8ce8a867f180ebaa1b4506f32df8133b3c527bea7edb763f590de72fcda3d55"
+    },
+    {
+      "path": "c/1033.chj",
+      "size": 1314,
+      "sha256": "daeb33049dfee474997a67be01e182d42f64120295ec9580f09fa3f07f333732",
+      "descriptor": "assets/c/1033.chj.json",
+      "format": "PNG",
+      "evidence": "O0O0OO.java:16–42,63–100",
+      "decoded_sha256": "57fb9e94d7ec2ff0e352ebd168de9adb0251d5c85c41a0c44a8387f4ee516cd0"
+    },
+    {
+      "path": "c/1034.chj",
+      "size": 690,
+      "sha256": "5a5bbe2811f3ebe58e0b9f2c97a82e0bf9c297466e5bdd12e8a0aa80cbbdab74",
+      "descriptor": "assets/c/1034.chj.json",
+      "format": "PNG",
+      "evidence": "O0O0OO.java:16–42,63–100",
+      "decoded_sha256": "5bbb6ed535ee28578c0c923d58177721e467ec0f08cdba1a7afcfbe09875fd26"
+    },
+    {
+      "path": "c/1035.chj",
+      "size": 391,
+      "sha256": "17a056ac0182b6926687d087b858b8bdac3d92c6f69986c22bb5a53be4f4dbd7",
+      "descriptor": "assets/c/1035.chj.json",
+      "format": "PNG",
+      "evidence": "O0O0OO.java:16–42,63–100",
+      "decoded_sha256": "ed270ee54622e425bbd1d29cdd756f590adf61c0639ee338ba76f31bbdd87590"
+    },
+    {
+      "path": "c/1036.chj",
+      "size": 2717,
+      "sha256": "657bd6869d297d0b96bcc8b52bc5aef396903135ec5957b7de9c2c64bc796f79",
+      "descriptor": "assets/c/1036.chj.json",
+      "format": "PNG",
+      "evidence": "O0O0OO.java:16–42,63–100",
+      "decoded_sha256": "891843a9e8363846169e8e76fd5e17afca414ad3fd97b643bd842dd6c3163888"
+    },
+    {
+      "path": "c/1037.chj",
+      "size": 3871,
+      "sha256": "2389726350e334db1c4dccf3622a61a80f2219374eb15d7cd8484944e3d1f12d",
+      "descriptor": "assets/c/1037.chj.json",
+      "format": "PNG",
+      "evidence": "O0O0OO.java:16–42,63–100",
+      "decoded_sha256": "58ff94ebbc4ea3785babac4d38c5826ec74ccead8c968a1db800ac3778db23fb"
+    },
+    {
+      "path": "c/1038.chj",
+      "size": 1449,
+      "sha256": "4149f4f37f38aa933c9e5c0b2467a7f7ade677078d0c26ed8adf14602c5213b3",
+      "descriptor": "assets/c/1038.chj.json",
+      "format": "PNG",
+      "evidence": "O0O0OO.java:16–42,63–100",
+      "decoded_sha256": "9e8f8a41f450717c81584f622bc33eccc406ffdd48446ec94f159a966be855f7"
+    },
+    {
+      "path": "c/1039.chj",
+      "size": 482,
+      "sha256": "d18873c3b2c829d2b3470f41ecda77f38a773e4ba846fa85706233586551b1ec",
+      "descriptor": "assets/c/1039.chj.json",
+      "format": "PNG",
+      "evidence": "O0O0OO.java:16–42,63–100",
+      "decoded_sha256": "5fdc0660f24c21b649da04abe7127b9bff78f3a7c62c81773c92f02c1b5fc45e"
+    },
+    {
+      "path": "c/1040.chj",
+      "size": 503,
+      "sha256": "415de0d87889dfeaf86abb11d0e811d53cded566c1220e6a826bd532b2e49aa8",
+      "descriptor": "assets/c/1040.chj.json",
+      "format": "PNG",
+      "evidence": "O0O0OO.java:16–42,63–100",
+      "decoded_sha256": "f660396483827303fb4d1333057667669b5add671df5102ea0d4fe32799cd940"
+    },
+    {
+      "path": "c/1041.chj",
+      "size": 300,
+      "sha256": "b1926179c75bdeae84c85d56f3f54b02553bd70fae9b4122519b3c621b524c95",
+      "descriptor": "assets/c/1041.chj.json",
+      "format": "PNG",
+      "evidence": "O0O0OO.java:16–42,63–100",
+      "decoded_sha256": "9258f4912f940c4f46503bed640f9dc38a4d1279ec647079f2a1592a9fdfec7d"
+    },
+    {
+      "path": "c/1042.chj",
+      "size": 1249,
+      "sha256": "7e17c2a0e8f71049b56c63ac35723cb5780a8a7b6dcdd4334af08a2b7e70e033",
+      "descriptor": "assets/c/1042.chj.json",
+      "format": "PNG",
+      "evidence": "O0O0OO.java:16–42,63–100",
+      "decoded_sha256": "351a4dbfdda7b61c495948ddb62ba32dbf591624c56225ceba47f8538d5630f6"
+    },
+    {
+      "path": "c/1043.chj",
+      "size": 2251,
+      "sha256": "df79a0b6c6a2bbae4ccd2d2c648cb891d4cf5b56dbc32fff6a2cc25d63088356",
+      "descriptor": "assets/c/1043.chj.json",
+      "format": "PNG",
+      "evidence": "O0O0OO.java:16–42,63–100",
+      "decoded_sha256": "c7f09b155f50d0bc35b778e10798d868ee4a1e75c91747ffdf1931acd75dcb62"
+    },
+    {
+      "path": "c/105.chj",
+      "size": 1307,
+      "sha256": "fed8e8477cdc0c6c2d56b8126272f518592fcdab9ac8d7b80045455d698f6822",
+      "descriptor": "assets/c/105.chj.json",
+      "format": "PNG",
+      "evidence": "O0O0OO.java:16–42,63–100",
+      "decoded_sha256": "901500638f480bc924d70ea4be64224650d9cea82a6b3f12d75ada34b676ab26"
+    },
+    {
+      "path": "c/106.chj",
+      "size": 537,
+      "sha256": "6456245323a86a1840546ee9c42c51598f87142d9fb1cd34fae1731142273f57",
+      "descriptor": "assets/c/106.chj.json",
+      "format": "PNG",
+      "evidence": "O0O0OO.java:16–42,63–100",
+      "decoded_sha256": "abc54e0395b718fc3907922997a2fac18ea5d55a0e42d76639f5e28bf75a80c8"
+    },
+    {
+      "path": "c/108.chj",
+      "size": 727,
+      "sha256": "4204dd5d65847009433acd7ecd374bd4a73e4ef53a7ae11242e2e4ff38e7dc46",
+      "descriptor": "assets/c/108.chj.json",
+      "format": "PNG",
+      "evidence": "O0O0OO.java:16–42,63–100",
+      "decoded_sha256": "3183f69f0f96a1a7c820d5831d39a235afac0413add50bc636e0379e7566ea3f"
+    },
+    {
+      "path": "c/117.chj",
+      "size": 650,
+      "sha256": "b3db7d05ecc5ce4582607b145aa4ec35cb52bc3d83f3ff24cff53f12f3daed66",
+      "descriptor": "assets/c/117.chj.json",
+      "format": "PNG",
+      "evidence": "O0O0OO.java:16–42,63–100",
+      "decoded_sha256": "739c43a53c92006ac3dba496730158dfb7c88ca2a5d6fa23d914b415e7324cd9"
+    },
+    {
+      "path": "c/121.chj",
+      "size": 1343,
+      "sha256": "f455d9e9e909b78644598523af21a58a213b579d8b60cd6c8a4d8da1ace9d5b3",
+      "descriptor": "assets/c/121.chj.json",
+      "format": "PNG",
+      "evidence": "O0O0OO.java:16–42,63–100",
+      "decoded_sha256": "b283b3491cd03f0fbfeef8168b943dc4c77bdac3e6a3c27a1616250f7a958367"
+    },
+    {
+      "path": "c/129.chj",
+      "size": 2053,
+      "sha256": "73f4d60801dcb3049db738a93b4ecb7fba29415650b933552937fe5d82823328",
+      "descriptor": "assets/c/129.chj.json",
+      "format": "PNG",
+      "evidence": "O0O0OO.java:16–42,63–100",
+      "decoded_sha256": "4ec547a69605dc636dfd691b47a3f0d40c60eb0bce1233472187e3cfaf15f108"
+    },
+    {
+      "path": "c/133.chj",
+      "size": 538,
+      "sha256": "3ef6ee4893d15ed45e7d2f1d7fbec5ec0f1d28ff6cece86c1659a482c2433ac4",
+      "descriptor": "assets/c/133.chj.json",
+      "format": "PNG",
+      "evidence": "O0O0OO.java:16–42,63–100",
+      "decoded_sha256": "234445da217592ffffcfe8db3c6cfb454dbef855abf822eb71f7aae1c590a0b3"
+    },
+    {
+      "path": "c/156.chj",
+      "size": 950,
+      "sha256": "a1ea9790343268f8558e694d72db65f6ccc7adf986520d25de785551044c5156",
+      "descriptor": "assets/c/156.chj.json",
+      "format": "PNG",
+      "evidence": "O0O0OO.java:16–42,63–100",
+      "decoded_sha256": "a229394efa4fd9e883a1aa0030573b5cdf9447395310f1149e03c8b66d97814b"
+    },
+    {
+      "path": "c/160.chj",
+      "size": 1703,
+      "sha256": "ecb902fbe080672f34e20e6f7c95818225c73b81fee9ceb93ea84f23c41386c5",
+      "descriptor": "assets/c/160.chj.json",
+      "format": "PNG",
+      "evidence": "O0O0OO.java:16–42,63–100",
+      "decoded_sha256": "df2b9407206386ae5d21f5c813c1620ec063b38885a18dc63039e3b3ac6873b4"
+    },
+    {
+      "path": "c/161.chj",
+      "size": 1415,
+      "sha256": "2c93ef45710346edaef7d31bcea992fea5e23989f198894e3cb6d3f2fff09ab4",
+      "descriptor": "assets/c/161.chj.json",
+      "format": "PNG",
+      "evidence": "O0O0OO.java:16–42,63–100",
+      "decoded_sha256": "c8879a2c973ff65724e93b13b1737dd2ef940bfd3fe9dd08e3fdeb43a6246680"
+    },
+    {
+      "path": "c/162.chj",
+      "size": 1056,
+      "sha256": "ffe6dccffcbd78f6e8e13abd1da794c2372ae7b60501b2f8d5aad4fff49a1129",
+      "descriptor": "assets/c/162.chj.json",
+      "format": "PNG",
+      "evidence": "O0O0OO.java:16–42,63–100",
+      "decoded_sha256": "f2ee767dc394dd240ce6fe6abf4731c584cbc17735f8333be699b362d1438c66"
+    },
+    {
+      "path": "c/2000.chj",
+      "size": 2014,
+      "sha256": "3515d712c1281e597d2c6d0bbe3af4301553ee71341ec8009075325c41c4d4c6",
+      "descriptor": "assets/c/2000.chj.json",
+      "format": "PNG",
+      "evidence": "O0O0OO.java:16–42,63–100",
+      "decoded_sha256": "4829f1382bc36214426a11772a6ef90b5b2135aec99a3fb0efaa94532c07b37c"
+    },
+    {
+      "path": "c/2001.chj",
+      "size": 2066,
+      "sha256": "3f6554f57e6211f9ce34737255926a5bde2d43b1ef2a90fe45410d4ffe888432",
+      "descriptor": "assets/c/2001.chj.json",
+      "format": "PNG",
+      "evidence": "O0O0OO.java:16–42,63–100",
+      "decoded_sha256": "b92d126421c1088eea4bde5685ab133aaab3e1d107dd8d7e877d1b1c22fc82a9"
+    },
+    {
+      "path": "c/2004.chj",
+      "size": 1686,
+      "sha256": "7f9c3fbbf65731702f57dec6c25171af9378b2032871f00aa45a7ff3a0f6ba99",
+      "descriptor": "assets/c/2004.chj.json",
+      "format": "PNG",
+      "evidence": "O0O0OO.java:16–42,63–100",
+      "decoded_sha256": "70b8b8909d929e80b1a9c0861659ca375246705eabe96b1a14832a32e3c8f0d5"
+    },
+    {
+      "path": "c/2005.chj",
+      "size": 2072,
+      "sha256": "6703d3b523a12866d87adbd36fd0b12d52ccf6782995772f2af03b639d8832c2",
+      "descriptor": "assets/c/2005.chj.json",
+      "format": "PNG",
+      "evidence": "O0O0OO.java:16–42,63–100",
+      "decoded_sha256": "fd025eabade5e6687350367ebe7413e645a9d372a8c9128609b7699ef998026a"
+    },
+    {
+      "path": "c/2006.chj",
+      "size": 1385,
+      "sha256": "551a13de246b456c972e6c8da7a6ca5e3f5484592df79ca5419559e4b53da528",
+      "descriptor": "assets/c/2006.chj.json",
+      "format": "PNG",
+      "evidence": "O0O0OO.java:16–42,63–100",
+      "decoded_sha256": "f4d25204bc3caed20747325690397b87dd6ebdef256471d64a6e7601c1a248b2"
+    },
+    {
+      "path": "c/2007.chj",
+      "size": 1579,
+      "sha256": "eccff691cbf8c8e5619c3159f4e9c6e71630b805735189a39faa2b53a05c0243",
+      "descriptor": "assets/c/2007.chj.json",
+      "format": "PNG",
+      "evidence": "O0O0OO.java:16–42,63–100",
+      "decoded_sha256": "55b2add32135a3edbac42592aba05cf2ff76ca9292bf60e7b3b7b09303486483"
+    },
+    {
+      "path": "c/2012.chj",
+      "size": 2515,
+      "sha256": "0d17f5d2dfeff920363a2f62af1d0e7a6d840bbf7ecbd124ca14d31dbd93a450",
+      "descriptor": "assets/c/2012.chj.json",
+      "format": "PNG",
+      "evidence": "O0O0OO.java:16–42,63–100",
+      "decoded_sha256": "88f4a55db59350e87fc821900fa2abcc34280e4e6e3bef81780475aba5a64f32"
+    },
+    {
+      "path": "c/2013.chj",
+      "size": 1771,
+      "sha256": "86df41146f8707bb27116421377766679ce0d1fc85ac8884404a32af304774db",
+      "descriptor": "assets/c/2013.chj.json",
+      "format": "PNG",
+      "evidence": "O0O0OO.java:16–42,63–100",
+      "decoded_sha256": "63e4867fd5a31d3c2b8ded87ee730bf9412e1828ba24b28f7106969aac617dda"
+    },
+    {
+      "path": "c/2014.chj",
+      "size": 1646,
+      "sha256": "3d4598ec11cdf4354e1aa8d9fa818bc1f175e3734e1e12495c1e6ddbc73d2b0e",
+      "descriptor": "assets/c/2014.chj.json",
+      "format": "PNG",
+      "evidence": "O0O0OO.java:16–42,63–100",
+      "decoded_sha256": "fe1708308ea888ce591f9c709901a241f21811879276637d77f2ddabed9e38ed"
+    },
+    {
+      "path": "c/2015.chj",
+      "size": 1532,
+      "sha256": "ee009cffee1bb5fc211c942410452973ef14876e975ab88d2e599b6a9be8300c",
+      "descriptor": "assets/c/2015.chj.json",
+      "format": "PNG",
+      "evidence": "O0O0OO.java:16–42,63–100",
+      "decoded_sha256": "b0c6144a4db36cac9a4383885f3c327383952a7b3bf7653b85ac5e886e94dce9"
+    },
+    {
+      "path": "c/2016.chj",
+      "size": 1219,
+      "sha256": "a6a6a04f4c0d1b816442b73fd8cec1ba7db63472a2347fb483db89cbc34a28b2",
+      "descriptor": "assets/c/2016.chj.json",
+      "format": "PNG",
+      "evidence": "O0O0OO.java:16–42,63–100",
+      "decoded_sha256": "166524b6805215a97cb76c71ea13632b511c21e75166281a017cb152621fb25c"
+    },
+    {
+      "path": "c/2017.chj",
+      "size": 2490,
+      "sha256": "79cfe0dbc2668a53f84269184995dff2c0c022e9920a99b6d25e7bd9e5ffddc6",
+      "descriptor": "assets/c/2017.chj.json",
+      "format": "PNG",
+      "evidence": "O0O0OO.java:16–42,63–100",
+      "decoded_sha256": "00118d858533de918c50b98280cc5c790e1c3e27a3f25a109740f2303f212d33"
+    },
+    {
+      "path": "c/2021.chj",
+      "size": 1005,
+      "sha256": "c72cd00b1c60d3c74d968c7aa3d0dcf5c6c6c50ffaad661e807670f301965c64",
+      "descriptor": "assets/c/2021.chj.json",
+      "format": "PNG",
+      "evidence": "O0O0OO.java:16–42,63–100",
+      "decoded_sha256": "5bdb902ec4a73d5e7e007df3e13a98051d4764c080cd1629482d18ad6ee1ba86"
+    },
+    {
+      "path": "c/2025.chj",
+      "size": 6484,
+      "sha256": "a48bafcef0f955d54f69699bb7638688a35973a991c8c3055a1c92e25099b7b5",
+      "descriptor": "assets/c/2025.chj.json",
+      "format": "PNG",
+      "evidence": "O0O0OO.java:16–42,63–100",
+      "decoded_sha256": "076d1b2890119a2d5ab417ca3bd0e0478d9b34a5aa303f50b6649202bbc4d18c"
+    },
+    {
+      "path": "c/2026.chj",
+      "size": 1916,
+      "sha256": "9ff221a96d571063d7dc6f91bd37933e8c65a3916f8b195d9a5a5df23d09348b",
+      "descriptor": "assets/c/2026.chj.json",
+      "format": "PNG",
+      "evidence": "O0O0OO.java:16–42,63–100",
+      "decoded_sha256": "32feabee99d398a3a8f8d1040a796f1ff326049e512b889097329050d86fd25e"
+    },
+    {
+      "path": "c/2027.chj",
+      "size": 1926,
+      "sha256": "e1a6633e8647e68ba87c3746aa976c38e17ae9e300884486583d61d2e18353d0",
+      "descriptor": "assets/c/2027.chj.json",
+      "format": "PNG",
+      "evidence": "O0O0OO.java:16–42,63–100",
+      "decoded_sha256": "b0d53868ea463088bfd087a7ab648762cce8b064727a5633c99dc3dea1e447e6"
+    },
+    {
+      "path": "c/2035.chj",
+      "size": 3384,
+      "sha256": "166df4b56a90ca3526f5e21634448f5f5a55b24239773ba73ec1a0b9f412c8fd",
+      "descriptor": "assets/c/2035.chj.json",
+      "format": "PNG",
+      "evidence": "O0O0OO.java:16–42,63–100",
+      "decoded_sha256": "45cbe717afe3c4a888574a389883134afbea21e8557b7ec038d3305d1ac20d25"
+    },
+    {
+      "path": "c/2036.chj",
+      "size": 2968,
+      "sha256": "1934dcfaadae7e0e6a41b06f163300ceda1ce18d7c5dd76423108c0837c4b1d8",
+      "descriptor": "assets/c/2036.chj.json",
+      "format": "PNG",
+      "evidence": "O0O0OO.java:16–42,63–100",
+      "decoded_sha256": "711ce8286f79900d8f6fa194e88760706172aef9f36394bea61d731f26985ad2"
+    },
+    {
+      "path": "c/2040.chj",
+      "size": 1089,
+      "sha256": "f86de20593fff469cb4cd1969cbf1509779ff8a51b2e17fa2879964010108709",
+      "descriptor": "assets/c/2040.chj.json",
+      "format": "PNG",
+      "evidence": "O0O0OO.java:16–42,63–100",
+      "decoded_sha256": "54c5cce3149f3efadc9a15b132e71c0555e43e073f08004442adaa1ae3b25a95"
+    },
+    {
+      "path": "c/2053.chj",
+      "size": 3789,
+      "sha256": "00dbc260d02ddbf0dcb429403e76531d9ab8b7542c788b8bc5a65eb830ef657e",
+      "descriptor": "assets/c/2053.chj.json",
+      "format": "PNG",
+      "evidence": "O0O0OO.java:16–42,63–100",
+      "decoded_sha256": "3a3b39a579972f379d3068fd59b6744020c8e5131ce31c7bffe1576fedf55e1e"
+    },
+    {
+      "path": "c/2056.chj",
+      "size": 833,
+      "sha256": "e228ed9105bc9b52965cdbe51226f24c85e7412c705ccbd0760c49b92d04d79d",
+      "descriptor": "assets/c/2056.chj.json",
+      "format": "PNG",
+      "evidence": "O0O0OO.java:16–42,63–100",
+      "decoded_sha256": "ed21e1da98586ef0e8ece16cf8100b597417053fb718d4c36900bc5e37de21d1"
+    },
+    {
+      "path": "c/21.chj",
+      "size": 1920,
+      "sha256": "821d4b60ee4592bd307a22f1c1a9cb374623520504e24ccc911b958f9cf6a0a1",
+      "descriptor": "assets/c/21.chj.json",
+      "format": "PNG",
+      "evidence": "O0O0OO.java:16–42,63–100",
+      "decoded_sha256": "6b410548bc590b1d90711ea1fba8187f8d77567a01e6649bd034522c65f05aa9"
+    },
+    {
+      "path": "c/248.chj",
+      "size": 758,
+      "sha256": "43788a8e0ac674b277b8eb88b52034673a249a25b3471a248fd6e3a202397572",
+      "descriptor": "assets/c/248.chj.json",
+      "format": "PNG",
+      "evidence": "O0O0OO.java:16–42,63–100",
+      "decoded_sha256": "fd686cd99b09501171b2db16bd021e410e73be42a9fe671ffd65fc7ef98f686e"
+    },
+    {
+      "path": "c/249.chj",
+      "size": 2097,
+      "sha256": "0d4d592badc6865d2223f659a6342f32f45606d01489d532f49c7d8c3e3d63cb",
+      "descriptor": "assets/c/249.chj.json",
+      "format": "PNG",
+      "evidence": "O0O0OO.java:16–42,63–100",
+      "decoded_sha256": "2ee9a183505f8d73376c93dc5c7379b49e4054a66363fed32f3d9f8d8274ddaa"
+    },
+    {
+      "path": "c/250.chj",
+      "size": 1750,
+      "sha256": "037bd9495556313833da280a1a9c02b1105b965f06639ff6743c5bd22765710f",
+      "descriptor": "assets/c/250.chj.json",
+      "format": "PNG",
+      "evidence": "O0O0OO.java:16–42,63–100",
+      "decoded_sha256": "d7cd0a9d9e2ede7344934131f9c8693e122e0941a941acc09f6b629da06774ac"
+    },
+    {
+      "path": "c/251.chj",
+      "size": 852,
+      "sha256": "12ec1833afc216b9357e0a0b117777aa84843e18fd570bb108904e9ea23e812e",
+      "descriptor": "assets/c/251.chj.json",
+      "format": "PNG",
+      "evidence": "O0O0OO.java:16–42,63–100",
+      "decoded_sha256": "c9e7647eaf66df3527be460c3f8c15284f7bf8e6740795c0454af2ac0e7d3990"
+    },
+    {
+      "path": "c/252.chj",
+      "size": 1068,
+      "sha256": "e0b2223ebf0f28a966713abbb25a29e07471b16f44d4b7e6d9a9a31981c110da",
+      "descriptor": "assets/c/252.chj.json",
+      "format": "PNG",
+      "evidence": "O0O0OO.java:16–42,63–100",
+      "decoded_sha256": "bf093d3ea688b8197da93fb1d63ff549648770b9ac54376474a836ceda7a7442"
+    },
+    {
+      "path": "c/255.chj",
+      "size": 2597,
+      "sha256": "a3a1b13092397e0ca12f232f47b925ed6e0dcfecfe208a90f88dd6389defbc96",
+      "descriptor": "assets/c/255.chj.json",
+      "format": "PNG",
+      "evidence": "O0O0OO.java:16–42,63–100",
+      "decoded_sha256": "ffc0476fd1c6e3e947b94c24019cbfe894312aeaa1f4b51208611824fee4a2a2"
+    },
+    {
+      "path": "c/256.chj",
+      "size": 1847,
+      "sha256": "e98f59800a96b1dde4fd057c6bb14e0f26be755269ad0b49c5ef8277006e3f7e",
+      "descriptor": "assets/c/256.chj.json",
+      "format": "PNG",
+      "evidence": "O0O0OO.java:16–42,63–100",
+      "decoded_sha256": "1a127d1846eef6e4ec31e3dd7368ed6520fe6a9dcb1111864fb8246f5285975d"
+    },
+    {
+      "path": "c/257.chj",
+      "size": 4104,
+      "sha256": "2df0eb26e75f406b9d39be363169b8719446fac9728f0fc29a8f01e0432d316a",
+      "descriptor": "assets/c/257.chj.json",
+      "format": "PNG",
+      "evidence": "O0O0OO.java:16–42,63–100",
+      "decoded_sha256": "70868a2205e8ad904d1df17acf1de027f5b47f9f065fea1887938d26d15781fa"
+    },
+    {
+      "path": "c/2572.chj",
+      "size": 600,
+      "sha256": "11d127755734ca089ad82ddaac1638123ed59328b472c50b4d03cbe85be6977b",
+      "descriptor": "assets/c/2572.chj.json",
+      "format": "PNG",
+      "evidence": "O0O0OO.java:16–42,63–100",
+      "decoded_sha256": "14db0d01706ec836e1dc82d589e978d875531ec889ade6fe2c447057e2563c38"
+    },
+    {
+      "path": "c/259.chj",
+      "size": 4664,
+      "sha256": "8945f32c6cc6c67feb94a0453a797564b4c435e2f3efcb7f00c95e11d8fc6b54",
+      "descriptor": "assets/c/259.chj.json",
+      "format": "PNG",
+      "evidence": "O0O0OO.java:16–42,63–100",
+      "decoded_sha256": "f355fa68abad3207e60b191e99976a9d87581b56ec518f8651926f84cf99b94f"
+    },
+    {
+      "path": "c/2592.chj",
+      "size": 656,
+      "sha256": "ead52e647cf9820b9e586d74ecb0fc8c0b020e5c67a675499d4daadecd72e544",
+      "descriptor": "assets/c/2592.chj.json",
+      "format": "PNG",
+      "evidence": "O0O0OO.java:16–42,63–100",
+      "decoded_sha256": "3078d5f94c07efc5a88fa30bbcac457ec20a503b658b171e230aa53fe857f59c"
+    },
+    {
+      "path": "c/261.chj",
+      "size": 2432,
+      "sha256": "aa6a7d0f290f28868edc6f1fe3aad255f8f113ac3b6fde7ac6cabcff80476e3e",
+      "descriptor": "assets/c/261.chj.json",
+      "format": "PNG",
+      "evidence": "O0O0OO.java:16–42,63–100",
+      "decoded_sha256": "169bacc091fa6aab0c06823512e3e2abfa4c7401bd66ce80623d600678e5f5ca"
+    },
+    {
+      "path": "c/2612.chj",
+      "size": 529,
+      "sha256": "2b4ae4eb27a4b47410ed2db904258ada7454f65f169d036c1238f50ffe471d63",
+      "descriptor": "assets/c/2612.chj.json",
+      "format": "PNG",
+      "evidence": "O0O0OO.java:16–42,63–100",
+      "decoded_sha256": "7a4184d0a705ecfaec0aa6e73fb8861f73624dbec167222ae8c466c1327edb2a"
+    },
+    {
+      "path": "c/263.chj",
+      "size": 3531,
+      "sha256": "cdeaa0a8b6d798309a0036824d7264e6911e49aeaa55c540765156efe5193df6",
+      "descriptor": "assets/c/263.chj.json",
+      "format": "PNG",
+      "evidence": "O0O0OO.java:16–42,63–100",
+      "decoded_sha256": "a54b6e0220a9b8c80babe454d115193f91bfc001b6fd2872cc6dcc1a5c59de01"
+    },
+    {
+      "path": "c/2632.chj",
+      "size": 554,
+      "sha256": "29cf5759a248844ebddfc22cc44cdfd73e15457d05197ffdb656b4d46eab4fd5",
+      "descriptor": "assets/c/2632.chj.json",
+      "format": "PNG",
+      "evidence": "O0O0OO.java:16–42,63–100",
+      "decoded_sha256": "b487ba814fe0811f9db28bbaf2d36978d28c66d5c2e2ff4545fb69bab6067ef4"
+    },
+    {
+      "path": "c/265.chj",
+      "size": 4700,
+      "sha256": "4e52cea80701ef65d39fc8a05443865cf31cfb6cffbe42eed05926c50ad055b3",
+      "descriptor": "assets/c/265.chj.json",
+      "format": "PNG",
+      "evidence": "O0O0OO.java:16–42,63–100",
+      "decoded_sha256": "f1167d2e05f66ab9bfc34b04b40fe0e90c14418fa5ed6028cf86cf089a942900"
+    },
+    {
+      "path": "c/2652.chj",
+      "size": 524,
+      "sha256": "2a5fdbbe919f1825a8c38f07dd6daf167a2361000728091e90cdd4ab01082eb7",
+      "descriptor": "assets/c/2652.chj.json",
+      "format": "PNG",
+      "evidence": "O0O0OO.java:16–42,63–100",
+      "decoded_sha256": "ec115375448814b2472c780fe56483eb78547cef23f50e5f0e00f2460112c60b"
+    },
+    {
+      "path": "c/267.chj",
+      "size": 4814,
+      "sha256": "6b837e49d39efd6bd7ed08da8e0e331574b6bce291b709674ca473823cbfcdc0",
+      "descriptor": "assets/c/267.chj.json",
+      "format": "PNG",
+      "evidence": "O0O0OO.java:16–42,63–100",
+      "decoded_sha256": "2cf2cb8b4a08bac525943f80cb8ddde6a8abe24e4638b069b24588dbe64cce6d"
+    },
+    {
+      "path": "c/2672.chj",
+      "size": 534,
+      "sha256": "9d157b46fc6745675088913769aeec5b2fa5e24a3e7bd6eca155a52607e5fa17",
+      "descriptor": "assets/c/2672.chj.json",
+      "format": "PNG",
+      "evidence": "O0O0OO.java:16–42,63–100",
+      "decoded_sha256": "e9361d0388a82530bec9582758663e6d5559e8f7dd1f3fe2a5c6a9fc39ba836b"
+    },
+    {
+      "path": "c/269.chj",
+      "size": 3326,
+      "sha256": "30ca13d2a3ff556acc3a8255f7a876a7e985623f76328bcd5d90060aea7fc477",
+      "descriptor": "assets/c/269.chj.json",
+      "format": "PNG",
+      "evidence": "O0O0OO.java:16–42,63–100",
+      "decoded_sha256": "f4a777aa451032b25a01405561115c6b87b4b0769bccd1322e388a8c68cbc745"
+    },
+    {
+      "path": "c/2692.chj",
+      "size": 470,
+      "sha256": "1fa4cf7daf76104e0e35b253baca4173d5eed72c7cb1f9a5412331bb7f1ac50e",
+      "descriptor": "assets/c/2692.chj.json",
+      "format": "PNG",
+      "evidence": "O0O0OO.java:16–42,63–100",
+      "decoded_sha256": "785b9db90eb5b1e9fce6f0d8588593697832f713838036e2db587998c3090a86"
+    },
+    {
+      "path": "c/271.chj",
+      "size": 3241,
+      "sha256": "1b3ebeffdd3b83ed61032915c24476d96feff4276a06efafdb88b7b2f045f062",
+      "descriptor": "assets/c/271.chj.json",
+      "format": "PNG",
+      "evidence": "O0O0OO.java:16–42,63–100",
+      "decoded_sha256": "b96ec0aa2b2e7f30bfb07a1b75a4245db003982f935b185b0679d09bd8f55a26"
+    },
+    {
+      "path": "c/2712.chj",
+      "size": 468,
+      "sha256": "d9f10e590fc0d6ea4ca0e1c20da6466b90beca60ed56edebb00d539f526b9924",
+      "descriptor": "assets/c/2712.chj.json",
+      "format": "PNG",
+      "evidence": "O0O0OO.java:16–42,63–100",
+      "decoded_sha256": "f529be4df75e1a4cd507e5105fa67ea705c76a65954dd27cf55d26e74895b869"
+    },
+    {
+      "path": "c/273.chj",
+      "size": 2902,
+      "sha256": "cf2c1b80509a5010e78f763e2d2edb5ad839423f86def1f09f7e99345f74c5b3",
+      "descriptor": "assets/c/273.chj.json",
+      "format": "PNG",
+      "evidence": "O0O0OO.java:16–42,63–100",
+      "decoded_sha256": "288177b82f21e95aa0543640412c354041f056716bbd5ec319f4d3210fe9ab12"
+    },
+    {
+      "path": "c/2732.chj",
+      "size": 499,
+      "sha256": "9511b3b4ef55555b3db28114065d9507549cd1d4d76c1fce68e63256fcfaff19",
+      "descriptor": "assets/c/2732.chj.json",
+      "format": "PNG",
+      "evidence": "O0O0OO.java:16–42,63–100",
+      "decoded_sha256": "9b6a65ae7b3c440d1168c8b85dde4714bec21a5f173a4ec238996c89c0d0710a"
+    },
+    {
+      "path": "c/275.chj",
+      "size": 3431,
+      "sha256": "c245cbb15da1987389028b8bd568576d9a686e2c4fc4d2bf8fb18bedcc629e0d",
+      "descriptor": "assets/c/275.chj.json",
+      "format": "PNG",
+      "evidence": "O0O0OO.java:16–42,63–100",
+      "decoded_sha256": "936a43420f53c26eec289f83b7bf72dbe53c29b8271c022a81a9334f5ac194e7"
+    },
+    {
+      "path": "c/2752.chj",
+      "size": 499,
+      "sha256": "3b42f6ce73de924fadc3cb2d96675408efd54c17b99566003224b4b8f1a35c8c",
+      "descriptor": "assets/c/2752.chj.json",
+      "format": "PNG",
+      "evidence": "O0O0OO.java:16–42,63–100",
+      "decoded_sha256": "6b4afc4a305fbfc7000016399f231c20e63ded238cb1b2062922882057c898d2"
+    },
+    {
+      "path": "c/277.chj",
+      "size": 2817,
+      "sha256": "28ab21a15548ee2d21a78ad4beedf556e88fde3aec680ea4efe1211d75df103f",
+      "descriptor": "assets/c/277.chj.json",
+      "format": "PNG",
+      "evidence": "O0O0OO.java:16–42,63–100",
+      "decoded_sha256": "ebea8c96717e42828ca9af0105a741ba7c24d9dbe950a8f02ed2c2e798abeaf6"
+    },
+    {
+      "path": "c/2772.chj",
+      "size": 850,
+      "sha256": "fb1ea00d7062fbc056de3bf62a67ddd370793638ac69edd98cee7101b279d64a",
+      "descriptor": "assets/c/2772.chj.json",
+      "format": "PNG",
+      "evidence": "O0O0OO.java:16–42,63–100",
+      "decoded_sha256": "de2d62ffc15d31053cebb72cbd269215028c75d46af1a51a557a4c614a77b3c1"
+    },
+    {
+      "path": "c/279.chj",
+      "size": 2954,
+      "sha256": "01f4f8e1ba0e91db1520f6a5143aa728c18e17bd39e7694098c8ed9e1de271b9",
+      "descriptor": "assets/c/279.chj.json",
+      "format": "PNG",
+      "evidence": "O0O0OO.java:16–42,63–100",
+      "decoded_sha256": "c0774729ad21556f604891abbd8e80edc0179c9e9d89bd3679b5f6c93642f6b2"
+    },
+    {
+      "path": "c/2792.chj",
+      "size": 902,
+      "sha256": "0c2afede2a2e31fe626d579ade5a01dd1729197116e213aee3699531ac9da83c",
+      "descriptor": "assets/c/2792.chj.json",
+      "format": "PNG",
+      "evidence": "O0O0OO.java:16–42,63–100",
+      "decoded_sha256": "5da5b3561fb645643e952c2899d028490088c0dcac0a3d5b89c2e8331bb251a5"
+    },
+    {
+      "path": "c/281.chj",
+      "size": 1256,
+      "sha256": "1e76b74734fa307740fa2083594b507cef891502c2135fc64254265e97fdf3bb",
+      "descriptor": "assets/c/281.chj.json",
+      "format": "PNG",
+      "evidence": "O0O0OO.java:16–42,63–100",
+      "decoded_sha256": "56ee496366fb2701953a089ab2abf9c891585d9483459a33fb99712c1fce5da9"
+    },
+    {
+      "path": "c/283.chj",
+      "size": 1285,
+      "sha256": "3146528cd185975307bcdc10a9805e03ff69b16c517ef48db17221bb97ba40b1",
+      "descriptor": "assets/c/283.chj.json",
+      "format": "PNG",
+      "evidence": "O0O0OO.java:16–42,63–100",
+      "decoded_sha256": "99c948ebb798d49ac9e05b7054be56ac92c5225574003ea11d4284dea9fe34dc"
+    },
+    {
+      "path": "c/285.chj",
+      "size": 3663,
+      "sha256": "b5cc6b999d59bd9f1c858a263be6466421d980b2a555125ffee5600cc508a2c8",
+      "descriptor": "assets/c/285.chj.json",
+      "format": "PNG",
+      "evidence": "O0O0OO.java:16–42,63–100",
+      "decoded_sha256": "78a388673424ef0299f282297b11645cd0f8c16aed84589084c7f49defb0e130"
+    },
+    {
+      "path": "c/2852.chj",
+      "size": 464,
+      "sha256": "02e707211b3057e9377012f35382255a2f1b67f643e845b925e180873514f4ad",
+      "descriptor": "assets/c/2852.chj.json",
+      "format": "PNG",
+      "evidence": "O0O0OO.java:16–42,63–100",
+      "decoded_sha256": "9f4d37cad356e4e665a9d49665faee36e45ccbb75d7557e9216ba6a164931bda"
+    },
+    {
+      "path": "c/287.chj",
+      "size": 3560,
+      "sha256": "5de7cb83bc5d5e5d6d1f96cc8a99ccbca540063f3f1dcfb1fd8c217469b1740d",
+      "descriptor": "assets/c/287.chj.json",
+      "format": "PNG",
+      "evidence": "O0O0OO.java:16–42,63–100",
+      "decoded_sha256": "b116f0e640b6a60c7e6c4f6360d9cc7dc7a3362521b2054aca13a963d577aa82"
+    },
+    {
+      "path": "c/2872.chj",
+      "size": 482,
+      "sha256": "a954ecf5524398a52d268d47a698147ea2859b0aa82c7d2ba46f20ff9e2bd0b6",
+      "descriptor": "assets/c/2872.chj.json",
+      "format": "PNG",
+      "evidence": "O0O0OO.java:16–42,63–100",
+      "decoded_sha256": "1d95aac5789a9fa364f0433819ae5c456b26b9409695e4ecc0b7c0d559032ee7"
+    },
+    {
+      "path": "c/289.chj",
+      "size": 2699,
+      "sha256": "82f8d30a8cd7d27e581330309c69da3ba00eb0d8ff4608a5f5912ec12e3f1d0e",
+      "descriptor": "assets/c/289.chj.json",
+      "format": "PNG",
+      "evidence": "O0O0OO.java:16–42,63–100",
+      "decoded_sha256": "874acea3af0db288ad8ee039a7ccdf7013e94b1c89b9d23f20371a4c660729d9"
+    },
+    {
+      "path": "c/29.chj",
+      "size": 315,
+      "sha256": "01721e4a0f4ed79dcd0eb7fe37e580191f54a45997ce8006327f9c86173952f6",
+      "descriptor": "assets/c/29.chj.json",
+      "format": "PNG",
+      "evidence": "O0O0OO.java:16–42,63–100",
+      "decoded_sha256": "3a9a62fb1d1fa0aa7b64730a30e8508bb01e82d65f34b61681711a30d0f83fd1"
+    },
+    {
+      "path": "c/291.chj",
+      "size": 3479,
+      "sha256": "519f36a01a27ea2dc5cae3dd9141dd9c402a1872221087e6b5d7bd5458598ddf",
+      "descriptor": "assets/c/291.chj.json",
+      "format": "PNG",
+      "evidence": "O0O0OO.java:16–42,63–100",
+      "decoded_sha256": "a77ec860d56826ae50db065382146f9b0f8596dad705c99b658f5b69094fd9a2"
+    },
+    {
+      "path": "c/297.chj",
+      "size": 1867,
+      "sha256": "cf6993f138a5bf9996e247f7aa18522b89af69d8f1d185f5602f950f7fbfc0db",
+      "descriptor": "assets/c/297.chj.json",
+      "format": "PNG",
+      "evidence": "O0O0OO.java:16–42,63–100",
+      "decoded_sha256": "2a0f8fc4416a47f9b6a640b59dcac283266d9990eadbda404209080b726628d8"
+    },
+    {
+      "path": "c/301.chj",
+      "size": 2875,
+      "sha256": "4776c5cb2a28f7d4852731f60d7a57cd7fefbd1f3ccd42219ca39f55412d87d3",
+      "descriptor": "assets/c/301.chj.json",
+      "format": "PNG",
+      "evidence": "O0O0OO.java:16–42,63–100",
+      "decoded_sha256": "ab5e5875ea5453f6f8ad5c78acf090155f9a3462921a2b2bcd7ad1852706c5d5"
+    },
+    {
+      "path": "c/302.chj",
+      "size": 1800,
+      "sha256": "f19a94732c17ccc08042cd074722a1e471c19df92f7475aadd78079d04d5df2a",
+      "descriptor": "assets/c/302.chj.json",
+      "format": "PNG",
+      "evidence": "O0O0OO.java:16–42,63–100",
+      "decoded_sha256": "da2741db26eccc53a3f872d28e5da2507e9e8d33c0b93d5a2eaa4ec561957f59"
+    },
+    {
+      "path": "c/303.chj",
+      "size": 3161,
+      "sha256": "c5935cbe4da1ce27f97eab09b19396423eafae3b17ee5476e73a143470125be9",
+      "descriptor": "assets/c/303.chj.json",
+      "format": "PNG",
+      "evidence": "O0O0OO.java:16–42,63–100",
+      "decoded_sha256": "dab8c94e0fd37966217543273523833183873c365ecadffa74733b6fab86ef82"
+    },
+    {
+      "path": "c/305.chj",
+      "size": 2173,
+      "sha256": "3462ee97ec44ee1efee039f965c540aa7bf07f664e99736d34962c24f479ca56",
+      "descriptor": "assets/c/305.chj.json",
+      "format": "PNG",
+      "evidence": "O0O0OO.java:16–42,63–100",
+      "decoded_sha256": "b8624e7616bc108b2278de40c27ac67362aebd5c6068e23cbb8ca4d9194e3364"
+    },
+    {
+      "path": "c/307.chj",
+      "size": 2290,
+      "sha256": "82c4c398bfe8972367765a9a30be1832c7840f78d3144cdadd6085eb02c3508f",
+      "descriptor": "assets/c/307.chj.json",
+      "format": "PNG",
+      "evidence": "O0O0OO.java:16–42,63–100",
+      "decoded_sha256": "af2952534fb077d84e4df8525435779c98937366877b2fa1d7c5628c510dc934"
+    },
+    {
+      "path": "c/309.chj",
+      "size": 464,
+      "sha256": "dba926e22846d51b8e85375a4510c7104848954a60bdf6b8923686f250fc5570",
+      "descriptor": "assets/c/309.chj.json",
+      "format": "PNG",
+      "evidence": "O0O0OO.java:16–42,63–100",
+      "decoded_sha256": "6dfd51333a9bf0ff7b0f4fc178ed12acf7ce454bd5dc8079f178f975469b3c53"
+    },
+    {
+      "path": "c/31.chj",
+      "size": 261,
+      "sha256": "5df1030ee2e370ef9fd1d49cd83ec46dec5762bff526a2f09d5e4d2ba6973e59",
+      "descriptor": "assets/c/31.chj.json",
+      "format": "PNG",
+      "evidence": "O0O0OO.java:16–42,63–100",
+      "decoded_sha256": "cdb22b8c8d3531a26f8a7637acb7506c028fd1efb86d7cc23b0e45868600f9fe"
+    },
+    {
+      "path": "c/310.chj",
+      "size": 3339,
+      "sha256": "7e948e8da10f46900074607cf74cf563ffb75f0f96bca4d39d2607ea1a1358cc",
+      "descriptor": "assets/c/310.chj.json",
+      "format": "PNG",
+      "evidence": "O0O0OO.java:16–42,63–100",
+      "decoded_sha256": "6021d672deeea2c40751f73e60b8815ea52b70734f9a9b752edcb74677f0e7c0"
+    },
+    {
+      "path": "c/313.chj",
+      "size": 4406,
+      "sha256": "24c839933f7054f09c4e708011cc25338333ceb4b8087bafda5b3c9ef9894aa8",
+      "descriptor": "assets/c/313.chj.json",
+      "format": "PNG",
+      "evidence": "O0O0OO.java:16–42,63–100",
+      "decoded_sha256": "7ae93967f55760d164f1e511930cdd265c15b83cbac128eee5c76bdcce6653de"
+    },
+    {
+      "path": "c/3132.chj",
+      "size": 473,
+      "sha256": "34e3d740a332803e79e5aded25e21d37797351086d436cac6ca797f125140b93",
+      "descriptor": "assets/c/3132.chj.json",
+      "format": "PNG",
+      "evidence": "O0O0OO.java:16–42,63–100",
+      "decoded_sha256": "151660d664d536b4571f907cce1c1c006396b04d3d6fc6be5cc46fd2155b58f5"
+    },
+    {
+      "path": "c/315.chj",
+      "size": 4777,
+      "sha256": "96f6008acd383c6162b5f8d9345168ee87005e704a22ef80cae70045c388ca31",
+      "descriptor": "assets/c/315.chj.json",
+      "format": "PNG",
+      "evidence": "O0O0OO.java:16–42,63–100",
+      "decoded_sha256": "3fcf0559c91a1263fd12f7674c53ddc48b445e5d8230d4b49c03d09f15e3ef33"
+    },
+    {
+      "path": "c/3152.chj",
+      "size": 501,
+      "sha256": "f09d468c16ad2c593aebbc510b463f96d92d99d9a954cbb00fbb683b2994c5ef",
+      "descriptor": "assets/c/3152.chj.json",
+      "format": "PNG",
+      "evidence": "O0O0OO.java:16–42,63–100",
+      "decoded_sha256": "0c4fda8c67de10d376388a804b1ecfae7d223ff571695d7a1cc05757c1598ec0"
+    },
+    {
+      "path": "c/317.chj",
+      "size": 3090,
+      "sha256": "a2c75630cbeaf3a557b6cbe6c610de72fe8f2e219c840fa7c7493d5eedb982b8",
+      "descriptor": "assets/c/317.chj.json",
+      "format": "PNG",
+      "evidence": "O0O0OO.java:16–42,63–100",
+      "decoded_sha256": "30117717aedbbf26cd288a0a76f595319343f0a32bb319f0477b6575f1a6bb9b"
+    },
+    {
+      "path": "c/3172.chj",
+      "size": 437,
+      "sha256": "e9b5f6f89ca110e28fb6f89703888407c010bed06da6cdf977c993db4c1d6269",
+      "descriptor": "assets/c/3172.chj.json",
+      "format": "PNG",
+      "evidence": "O0O0OO.java:16–42,63–100",
+      "decoded_sha256": "43ea18cdd500db744b22534796d8fcf7693fb896374a1e73944e28e084ccc6ff"
+    },
+    {
+      "path": "c/319.chj",
+      "size": 3574,
+      "sha256": "67bcd20aac8b980a2700015dba427e1e7e081d8e39d7a8ba4086f075cea33a7e",
+      "descriptor": "assets/c/319.chj.json",
+      "format": "PNG",
+      "evidence": "O0O0OO.java:16–42,63–100",
+      "decoded_sha256": "d29c566503c4a4befa424d4446bd46574f943f89cda0cb9502f28fc5333541a2"
+    },
+    {
+      "path": "c/3192.chj",
+      "size": 468,
+      "sha256": "302e6799a8094db2c03a3107b408f085f80b92ed4a1bac3572dea7ffb2140a9a",
+      "descriptor": "assets/c/3192.chj.json",
+      "format": "PNG",
+      "evidence": "O0O0OO.java:16–42,63–100",
+      "decoded_sha256": "5e937dc355e2d98cfb9e26dbac3c31aef307dfa41625c29924e1bb10c3f836ce"
+    },
+    {
+      "path": "c/32.chj",
+      "size": 230,
+      "sha256": "5bac4bcefd2111ee1592e85d39e056c86c042a25aff82c9099887b3bb7dcd28b",
+      "descriptor": "assets/c/32.chj.json",
+      "format": "PNG",
+      "evidence": "O0O0OO.java:16–42,63–100",
+      "decoded_sha256": "aee49a4f8ed82c7783380416b68852171052b5438a84a4aafe09c1cb34599bdb"
+    },
+    {
+      "path": "c/33.chj",
+      "size": 282,
+      "sha256": "102457e83b55649c80023ce085fe6d9951b294cb9c81b2b3d5db1d18323de8c2",
+      "descriptor": "assets/c/33.chj.json",
+      "format": "PNG",
+      "evidence": "O0O0OO.java:16–42,63–100",
+      "decoded_sha256": "cd84de1769302b22087b1596c28c389c20807a1a247a3b1ec95f5897ebe42c1c"
+    },
+    {
+      "path": "c/34.chj",
+      "size": 260,
+      "sha256": "0c2436a591cc6336ae9fde9c77670247e0c1375c12e9aa53ccbd36aa08f32bae",
+      "descriptor": "assets/c/34.chj.json",
+      "format": "PNG",
+      "evidence": "O0O0OO.java:16–42,63–100",
+      "decoded_sha256": "92b1c939ee164a17c6985172fb82a7124e2f8828d6efa1d7b5d2850e0e64b2ba"
+    },
+    {
+      "path": "c/340.chj",
+      "size": 1632,
+      "sha256": "8de1fb765509c94487ba328b6e0f7dd1ec559e8763ae1edbe38efec5ea39847f",
+      "descriptor": "assets/c/340.chj.json",
+      "format": "PNG",
+      "evidence": "O0O0OO.java:16–42,63–100",
+      "decoded_sha256": "6126c9100369db23b09b979a40b91c00f3a5cd4fe8f855fb021a3402bbe7d131"
+    },
+    {
+      "path": "c/341.chj",
+      "size": 749,
+      "sha256": "da48bb93b3bdfe5f2ac1fed5499ef93bd26e02bd89452d53ee23d0bcea5f6382",
+      "descriptor": "assets/c/341.chj.json",
+      "format": "PNG",
+      "evidence": "O0O0OO.java:16–42,63–100",
+      "decoded_sha256": "343ff01a6d3c7195c6fcaaee2eab6bb3ece632b37601c38adb27ab3138e419f0"
+    },
+    {
+      "path": "c/342.chj",
+      "size": 1410,
+      "sha256": "239fb1c9e39689eb97f0aa07c0c0c21783bc0ec5fe71bd29f7b3bae5a7b97fb2",
+      "descriptor": "assets/c/342.chj.json",
+      "format": "PNG",
+      "evidence": "O0O0OO.java:16–42,63–100",
+      "decoded_sha256": "647db7076123d5a5c884f0d5ab5f894f8fe7c063aa8cb363fcabc1ddadc9e5ff"
+    },
+    {
+      "path": "c/345.chj",
+      "size": 1535,
+      "sha256": "d4131202f766296d18be3a9bbac5ceab55daf56556fd49b3c15e990e0434688e",
+      "descriptor": "assets/c/345.chj.json",
+      "format": "PNG",
+      "evidence": "O0O0OO.java:16–42,63–100",
+      "decoded_sha256": "3a7d1dda8a671c867abffb17b719e2b13db3b0989de0789a50ff6b0239616313"
+    },
+    {
+      "path": "c/35.chj",
+      "size": 401,
+      "sha256": "7f09734ec9bd9d3b2c35f738101cb07a008e6436c0627334f30da3e6462d7db0",
+      "descriptor": "assets/c/35.chj.json",
+      "format": "PNG",
+      "evidence": "O0O0OO.java:16–42,63–100",
+      "decoded_sha256": "f02f9029ebc785b521192466e6d534a19baab1880eb7aa5718d13a915ff9418f"
+    },
+    {
+      "path": "c/350.chj",
+      "size": 1930,
+      "sha256": "f1818cc322990ba186dafc4f6dddce339ee7ef05edf4b54ea5e6a774d5ac8a73",
+      "descriptor": "assets/c/350.chj.json",
+      "format": "PNG",
+      "evidence": "O0O0OO.java:16–42,63–100",
+      "decoded_sha256": "cd47747667ee01e2b05bb7272bd4cb919c4a4edbf850e3420d04a3024a46c634"
+    },
+    {
+      "path": "c/3612.chj",
+      "size": 1067,
+      "sha256": "1970a3677a245dad8a3dc1c581d7fe3bbd1d36f0e549b15302118788916a9168",
+      "descriptor": "assets/c/3612.chj.json",
+      "format": "PNG",
+      "evidence": "O0O0OO.java:16–42,63–100",
+      "decoded_sha256": "2078851636c32597757e9332e68553c980f5ef10c22af3e06d7f9c75fa69f91e"
+    },
+    {
+      "path": "c/365.chj",
+      "size": 325,
+      "sha256": "c7039a50b0258b2407eb3603f57da4e6119da38f87214c1b495ea36435fd1cdd",
+      "descriptor": "assets/c/365.chj.json",
+      "format": "PNG",
+      "evidence": "O0O0OO.java:16–42,63–100",
+      "decoded_sha256": "5aee9ae288590a8d4c1818e7cb76be9f7045b1ad7095cce8c26cfebb4c58df6e"
+    },
+    {
+      "path": "c/366.chj",
+      "size": 228,
+      "sha256": "6c742d9c08d97211a399d436218e0303328197cd63d37b3d31a963ccde4690df",
+      "descriptor": "assets/c/366.chj.json",
+      "format": "PNG",
+      "evidence": "O0O0OO.java:16–42,63–100",
+      "decoded_sha256": "4761a15efd79bb9beca2fc3168a8ee0d493427cd5a5066e0812b5679ad3b2c57"
+    },
+    {
+      "path": "c/367.chj",
+      "size": 214,
+      "sha256": "6eba763f358afa44ab245e8b8c8f9ac4942039581455f3ac674254d5825d5963",
+      "descriptor": "assets/c/367.chj.json",
+      "format": "PNG",
+      "evidence": "O0O0OO.java:16–42,63–100",
+      "decoded_sha256": "224812346cb4eb9fca6d7c415550f1c0cdee8e44dc2ac03018ab51a41fe3a4d5"
+    },
+    {
+      "path": "c/368.chj",
+      "size": 226,
+      "sha256": "0234620e9155a708a4e2ed856906db43d132969f70397394da4d983d971bcc8c",
+      "descriptor": "assets/c/368.chj.json",
+      "format": "PNG",
+      "evidence": "O0O0OO.java:16–42,63–100",
+      "decoded_sha256": "498b0eaeb4d815d2c8296ecd3cad8ed88e1d03f273d695e67d93fe3b7629555d"
+    },
+    {
+      "path": "c/369.chj",
+      "size": 298,
+      "sha256": "4021a6f96e5e115bace8958476176a6012a185ba8f7409ebd492cab38a4d1fc4",
+      "descriptor": "assets/c/369.chj.json",
+      "format": "PNG",
+      "evidence": "O0O0OO.java:16–42,63–100",
+      "decoded_sha256": "3a8118fcbd8314a82e86fe2d6114d4fdc101e4f8ae78c4ecddca20a16d620dc2"
+    },
+    {
+      "path": "c/37.chj",
+      "size": 2379,
+      "sha256": "74b457af30bff6d9c219c3c6278a29ab9d16bc641587fcf329a93a1a9c2e0c93",
+      "descriptor": "assets/c/37.chj.json",
+      "format": "PNG",
+      "evidence": "O0O0OO.java:16–42,63–100",
+      "decoded_sha256": "2d542d8676b14f5aab50dacee039287b0911370afc055cc4ab6a0f7eb2183bda"
+    },
+    {
+      "path": "c/370.chj",
+      "size": 220,
+      "sha256": "388c8728ee83b3311cf476a00f068082f528d430584227e7d72d655ccb81a936",
+      "descriptor": "assets/c/370.chj.json",
+      "format": "PNG",
+      "evidence": "O0O0OO.java:16–42,63–100",
+      "decoded_sha256": "abff89ae1ef1736ba0aeb1c6fe23308c1fc3e53cb15ed895606f886fba6bf25e"
+    },
+    {
+      "path": "c/371.chj",
+      "size": 241,
+      "sha256": "7f4092a8e2438c329d2e9d10b5f2c184362134bbcb9e98335089e42e381e6128",
+      "descriptor": "assets/c/371.chj.json",
+      "format": "PNG",
+      "evidence": "O0O0OO.java:16–42,63–100",
+      "decoded_sha256": "ad3e1c39fbb61d16e2e5ced6cd7006bb87f1a7a15f6a3efa4e23511f2c9a604b"
+    },
+    {
+      "path": "c/372.chj",
+      "size": 325,
+      "sha256": "185b0194b2efcf89b83e1401f284679ee642ded546171b8521ce5aef27b79b68",
+      "descriptor": "assets/c/372.chj.json",
+      "format": "PNG",
+      "evidence": "O0O0OO.java:16–42,63–100",
+      "decoded_sha256": "4b64eb59b876988951412a10cbceee1ef5d8ad743ab25bd1efcd09c2b9c581b6"
+    },
+    {
+      "path": "c/373.chj",
+      "size": 263,
+      "sha256": "dd0181401097a60d3f7e1c6ffa82686b4e477ffe669365985be15086a98cdb96",
+      "descriptor": "assets/c/373.chj.json",
+      "format": "PNG",
+      "evidence": "O0O0OO.java:16–42,63–100",
+      "decoded_sha256": "3d24ec18a30a467b7c90174b73d313e4a40238db09374feb5a1a3274be694196"
+    },
+    {
+      "path": "c/374.chj",
+      "size": 266,
+      "sha256": "2b7316cc63e476235bc3b99c3fc7ab58eac11c20de8b804d3fc1da900755740f",
+      "descriptor": "assets/c/374.chj.json",
+      "format": "PNG",
+      "evidence": "O0O0OO.java:16–42,63–100",
+      "decoded_sha256": "f6db8c0ee692c25d32b8fa04c1bbc5f9788971e6df35c38a706380481e145a1f"
+    },
+    {
+      "path": "c/375.chj",
+      "size": 267,
+      "sha256": "c7c02ae9faa69bbb5dab91d839247fe56e26b51212d93863bb5df74598946fb5",
+      "descriptor": "assets/c/375.chj.json",
+      "format": "PNG",
+      "evidence": "O0O0OO.java:16–42,63–100",
+      "decoded_sha256": "3b1cd236ce871f871f98e94262a74ae11c6f30c35a6ef98cc831372446c8a377"
+    },
+    {
+      "path": "c/376.chj",
+      "size": 270,
+      "sha256": "57ff90a9c1921412753a75462e2b38d2c1b989a910b812664525136209de51cf",
+      "descriptor": "assets/c/376.chj.json",
+      "format": "PNG",
+      "evidence": "O0O0OO.java:16–42,63–100",
+      "decoded_sha256": "5c4376a2d3c33b813febd4f09a65ea382b6b0dc07b3948bc4d386d26638ebe2c"
+    },
+    {
+      "path": "c/377.chj",
+      "size": 303,
+      "sha256": "d72313cfe6dc366f8066ef0f638f2d111e925e757c795cef3d5ad9288efe751b",
+      "descriptor": "assets/c/377.chj.json",
+      "format": "PNG",
+      "evidence": "O0O0OO.java:16–42,63–100",
+      "decoded_sha256": "678a7bf72e1e4ef40fe55d9b56771486e62ca89a65d7c31b79a77851b0b84a10"
+    },
+    {
+      "path": "c/378.chj",
+      "size": 264,
+      "sha256": "3a7a6b9aad161101b538a9dd796b68d6a6464f6a6fb6cebff4e02e9e4855b407",
+      "descriptor": "assets/c/378.chj.json",
+      "format": "PNG",
+      "evidence": "O0O0OO.java:16–42,63–100",
+      "decoded_sha256": "b726a1314449e2d14741d4d4b22f91ba8774d477db72a41a3a46975ad59d9ede"
+    },
+    {
+      "path": "c/379.chj",
+      "size": 314,
+      "sha256": "532f77d30e739f2caf6ba81c42c86b39f0e284c52fc2bde30fe57862260117d0",
+      "descriptor": "assets/c/379.chj.json",
+      "format": "PNG",
+      "evidence": "O0O0OO.java:16–42,63–100",
+      "decoded_sha256": "e846ba97b18f66935d95b559716c5e0a70435b9fb5bade952f45cc7bab03b0c1"
+    },
+    {
+      "path": "c/380.chj",
+      "size": 355,
+      "sha256": "a5756aa8af3b33023b60d810c6f1779fd7d9c2de70afd12afe53d04d20c21f23",
+      "descriptor": "assets/c/380.chj.json",
+      "format": "PNG",
+      "evidence": "O0O0OO.java:16–42,63–100",
+      "decoded_sha256": "ad110004a34c361324038ded13489ce463b47a6b9ec346acee3311ecd83c6261"
+    },
+    {
+      "path": "c/381.chj",
+      "size": 303,
+      "sha256": "5bf82f62e5622b371d5804a88dd7452f01e5adff90b1b767264949087ef5fe80",
+      "descriptor": "assets/c/381.chj.json",
+      "format": "PNG",
+      "evidence": "O0O0OO.java:16–42,63–100",
+      "decoded_sha256": "9099dff03e2044f0a7e409582ab4867da3d21912a39c6d5a73b3978ac9d5205a"
+    },
+    {
+      "path": "c/382.chj",
+      "size": 341,
+      "sha256": "e2f2ba727cf49c5d891031e5106f814a66ed9ea134720d8454949a9bac44e400",
+      "descriptor": "assets/c/382.chj.json",
+      "format": "PNG",
+      "evidence": "O0O0OO.java:16–42,63–100",
+      "decoded_sha256": "e3925ea4346299c85b174b4d036f29c7aece01e9e4da6a8191fa03fa2c39f968"
+    },
+    {
+      "path": "c/383.chj",
+      "size": 341,
+      "sha256": "ce1c6bd2a75a2bb968d4bb260d2d4f58d5855b490f88a4b64f3702e3742b97ee",
+      "descriptor": "assets/c/383.chj.json",
+      "format": "PNG",
+      "evidence": "O0O0OO.java:16–42,63–100",
+      "decoded_sha256": "8a421712fdb4f30104b750af104968b83376228d6c7cfdef4179296ff0742d94"
+    },
+    {
+      "path": "c/384.chj",
+      "size": 278,
+      "sha256": "481d044595131b0086c72c856b0e43c0cfdcb91307a6da5ee95bce171503d074",
+      "descriptor": "assets/c/384.chj.json",
+      "format": "PNG",
+      "evidence": "O0O0OO.java:16–42,63–100",
+      "decoded_sha256": "248d0ae032b2849681489fe1afe8c2db6a6868ee1c33e5392f597688cd1f9dff"
+    },
+    {
+      "path": "c/385.chj",
+      "size": 407,
+      "sha256": "d097c5b84aedbf52f436e93c04028f56d9d929ac811daf151278cfbd698d4435",
+      "descriptor": "assets/c/385.chj.json",
+      "format": "PNG",
+      "evidence": "O0O0OO.java:16–42,63–100",
+      "decoded_sha256": "ee7a08b50f7cb09a55a4e7e4397d2e36f6d03b5fc7fc887d6d2d04639a2f81f5"
+    },
+    {
+      "path": "c/389.chj",
+      "size": 1021,
+      "sha256": "d55182aea8ad179a5a10e9f0fa81863b16a60ed5d3d05bb20e80710fbf66c994",
+      "descriptor": "assets/c/389.chj.json",
+      "format": "PNG",
+      "evidence": "O0O0OO.java:16–42,63–100",
+      "decoded_sha256": "87d50f65e1a41f05779b809c15381dc45ac6a4b8ed04c0c38111444834e9dcaa"
+    },
+    {
+      "path": "c/39.chj",
+      "size": 327,
+      "sha256": "3a1ebbba82dc42284f7ded17157b1d96c712f827d523a3b5f12f87a52a07e92b",
+      "descriptor": "assets/c/39.chj.json",
+      "format": "PNG",
+      "evidence": "O0O0OO.java:16–42,63–100",
+      "decoded_sha256": "2640a3075dc09295dd91e0ff08d4f1c4be456ced68ed6baa8a83f6a384f239ec"
+    },
+    {
+      "path": "c/391.chj",
+      "size": 2196,
+      "sha256": "7f23fb3d677bed6e235ee03040ad34230664a87c2d012443a27873216c5a4144",
+      "descriptor": "assets/c/391.chj.json",
+      "format": "PNG",
+      "evidence": "O0O0OO.java:16–42,63–100",
+      "decoded_sha256": "8f56a0f05038c119fdf340a196fab5eb1bbb2ccb87df460aed04a061cdad3954"
+    },
+    {
+      "path": "c/4001.chj",
+      "size": 3116,
+      "sha256": "a2afe3accb1b3413f8680effd2d4dbc0d465fa7ca1b5f5bf46e82f85c52a16ee",
+      "descriptor": "assets/c/4001.chj.json",
+      "format": "PNG",
+      "evidence": "O0O0OO.java:16–42,63–100",
+      "decoded_sha256": "dea4cf407efb6ac8aaae5c54a922ce44c541a71da4bf0c7d3d506b7a3268981d"
+    },
+    {
+      "path": "c/4002.chj",
+      "size": 1811,
+      "sha256": "d7d057e9476d9661a156792fbd5e1abf91b3722af7ea63bf242f5e98e4d2e7b7",
+      "descriptor": "assets/c/4002.chj.json",
+      "format": "PNG",
+      "evidence": "O0O0OO.java:16–42,63–100",
+      "decoded_sha256": "c1a4e44522bbcdd8199ecfc128838ecdb3dffbc801b976ed5c994ebbaef0fd44"
+    },
+    {
+      "path": "c/42.chj",
+      "size": 2871,
+      "sha256": "e7894be70e5a71fc329a1e9971909a9fe645013fb9d2801f3e33a1b3bfd3a802",
+      "descriptor": "assets/c/42.chj.json",
+      "format": "PNG",
+      "evidence": "O0O0OO.java:16–42,63–100",
+      "decoded_sha256": "866a336e608922495e94652f3d2fb8fa381d3e098eeeaa2ced9214f613b9650d"
+    },
+    {
+      "path": "c/421.chj",
+      "size": 3778,
+      "sha256": "a4dcb10dcbe71cbe1941dc8816e0091d6e8541af5a3a020a30154bc28a5778d8",
+      "descriptor": "assets/c/421.chj.json",
+      "format": "PNG",
+      "evidence": "O0O0OO.java:16–42,63–100",
+      "decoded_sha256": "7aee941b86d61eec26eeb07e339c159ed962cc647285bfa0844251211d7d5c35"
+    },
+    {
+      "path": "c/422.chj",
+      "size": 3207,
+      "sha256": "b2e992c09f05654de540d3f59de5dac9823f640d6d25af339ac830134919d486",
+      "descriptor": "assets/c/422.chj.json",
+      "format": "PNG",
+      "evidence": "O0O0OO.java:16–42,63–100",
+      "decoded_sha256": "f95a239c0bfd44e1cda552297114c862a464de4188ec2a278d59a40190b7323c"
+    },
+    {
+      "path": "c/425.chj",
+      "size": 1965,
+      "sha256": "c0efc478fda229593ae53788087ebb0fbfdfb1172b22c0e090eb02f8055f6a4f",
+      "descriptor": "assets/c/425.chj.json",
+      "format": "PNG",
+      "evidence": "O0O0OO.java:16–42,63–100",
+      "decoded_sha256": "ee4b92a6d8a716eeeebd8547e122b56fd7ac4c059d8359d0ac71d59f245f7050"
+    },
+    {
+      "path": "c/427.chj",
+      "size": 2345,
+      "sha256": "0ea73111cfa1f6bd07972de19800cce1b8ea506a4695fec51fbcf1795e7b891e",
+      "descriptor": "assets/c/427.chj.json",
+      "format": "PNG",
+      "evidence": "O0O0OO.java:16–42,63–100",
+      "decoded_sha256": "1cce15845f8c938ad5021a324f55ff64681c666a240ccb62c6c2d06d593354ef"
+    },
+    {
+      "path": "c/429.chj",
+      "size": 2902,
+      "sha256": "66f8e2a682077048ca83eed3ea002a5cd6a84447142577f9a3c79d563883dad4",
+      "descriptor": "assets/c/429.chj.json",
+      "format": "PNG",
+      "evidence": "O0O0OO.java:16–42,63–100",
+      "decoded_sha256": "5d326e9fb04549c28deb2554a0dc1b4e31a2bfc9769ad778866d90b643c44e0c"
+    },
+    {
+      "path": "c/438.chj",
+      "size": 1522,
+      "sha256": "40b5113e4a068268c71f7a88dab9ceaa1439d69ed4bccc3633accd20427ab127",
+      "descriptor": "assets/c/438.chj.json",
+      "format": "PNG",
+      "evidence": "O0O0OO.java:16–42,63–100",
+      "decoded_sha256": "5d08ded59b4a49f23329b1b6f4c2fb7cbd18673aded8dd9d2a72e51749288bf4"
+    },
+    {
+      "path": "c/440.chj",
+      "size": 1848,
+      "sha256": "4b65fbb0b5e2c93c0b7afd089b071da447a79ba8e6c10a370af91b68f7efbb32",
+      "descriptor": "assets/c/440.chj.json",
+      "format": "PNG",
+      "evidence": "O0O0OO.java:16–42,63–100",
+      "decoded_sha256": "8aa426606a69ebc40b49c02f7283752c0283444aaaee45592986329380c203bb"
+    },
+    {
+      "path": "c/442.chj",
+      "size": 2275,
+      "sha256": "386f405321b3bf26ea94d32cfe489c8ad4451a86f2060fbe5eb01ad9f48d75b5",
+      "descriptor": "assets/c/442.chj.json",
+      "format": "PNG",
+      "evidence": "O0O0OO.java:16–42,63–100",
+      "decoded_sha256": "f9047b2c594d62f041f34ed87ef520f334a4be487e127021910f4fce750f6ab8"
+    },
+    {
+      "path": "c/461.chj",
+      "size": 3073,
+      "sha256": "75fcde6983291fe023fc2ae6587da1922fed8b93862d83a23595c25719d4f737",
+      "descriptor": "assets/c/461.chj.json",
+      "format": "PNG",
+      "evidence": "O0O0OO.java:16–42,63–100",
+      "decoded_sha256": "f0ebfb86f097ecf7d2ee7c1418a5db25d26f34294131bc92a0bc9b7ba89cbbab"
+    },
+    {
+      "path": "c/465.chj",
+      "size": 2433,
+      "sha256": "d96e83687ee03f52a5cf20300908d00fdd898220c0a3b65a0abbbd20160a19ee",
+      "descriptor": "assets/c/465.chj.json",
+      "format": "PNG",
+      "evidence": "O0O0OO.java:16–42,63–100",
+      "decoded_sha256": "9d7da56cd6fe96256f5ac88bc7390e52b31447ba71e7984b1ed021906db78264"
+    },
+    {
+      "path": "c/5000.chj",
+      "size": 934,
+      "sha256": "7ecbc38690398316c838f70efb71230d59a5ba94d648a8d78614c5cc342c6d6e",
+      "descriptor": "assets/c/5000.chj.json",
+      "format": "PNG",
+      "evidence": "O0O0OO.java:16–42,63–100",
+      "decoded_sha256": "e1f969d72f82a8e04d409f8664b1e826c4c7993c84d4182bcc8b11afcec482af"
+    },
+    {
+      "path": "c/51.chj",
+      "size": 376,
+      "sha256": "1f759406e8536b776261e20ffa0079e823654d83056201e2d5ebf1b4f5cad704",
+      "descriptor": "assets/c/51.chj.json",
+      "format": "PNG",
+      "evidence": "O0O0OO.java:16–42,63–100",
+      "decoded_sha256": "f352bbcce3c1fe5b8962616afe5d45784b3340c5bf39efa836b5e5792842a238"
+    },
+    {
+      "path": "c/5302.chj",
+      "size": 528,
+      "sha256": "e5f1a3f7a555b35d8a32d79e1e83bd575e1b566b2d7165bfcb48f5b4717452ce",
+      "descriptor": "assets/c/5302.chj.json",
+      "format": "PNG",
+      "evidence": "O0O0OO.java:16–42,63–100",
+      "decoded_sha256": "8dc1b56eebe1f9cfc76628f101bae87184653bdff1f416f73f8f3f4476c91a53"
+    },
+    {
+      "path": "c/5402.chj",
+      "size": 854,
+      "sha256": "c9ebfe71a77ddb4e832d4868c39a7d95aeb2afea04ddff70ac120a19559e3106",
+      "descriptor": "assets/c/5402.chj.json",
+      "format": "PNG",
+      "evidence": "O0O0OO.java:16–42,63–100",
+      "decoded_sha256": "ec4ae7c41b82127cce06f5c57464879f1f66798e2f86b943ec4f8b841442c943"
+    },
+    {
+      "path": "c/58.chj",
+      "size": 476,
+      "sha256": "6b0a20614492eba010ad2f6915bfe3ffbb5215bf7299803f466fb379b408d908",
+      "descriptor": "assets/c/58.chj.json",
+      "format": "PNG",
+      "evidence": "O0O0OO.java:16–42,63–100",
+      "decoded_sha256": "4ce6043d349d2f0624129abb7ae5b5642d231cd8811f08cebc3dd4fe602ec70d"
+    },
+    {
+      "path": "c/59.chj",
+      "size": 756,
+      "sha256": "81d9cdad00602f33af6d866750dd81ece463f23aa6c15c5f8e166d3ad4cb3f9e",
+      "descriptor": "assets/c/59.chj.json",
+      "format": "PNG",
+      "evidence": "O0O0OO.java:16–42,63–100",
+      "decoded_sha256": "c8f1b662a8cde8d1546e196ff47a5124fb93d69ef607223104141b1483544a9f"
+    },
+    {
+      "path": "c/77.chj",
+      "size": 391,
+      "sha256": "28f71188223964a1d61618935a0bfca10f88553fb94bb1315a2efac010d0b081",
+      "descriptor": "assets/c/77.chj.json",
+      "format": "PNG",
+      "evidence": "O0O0OO.java:16–42,63–100",
+      "decoded_sha256": "0d4058cb1a0094e1c289b7a6f736a0a0a63753f12c33758f13b5e070c5f45b15"
+    },
+    {
+      "path": "d/0.tij",
+      "size": 155,
+      "sha256": "ea369867a924222caa539e6ebb44507426c454617c6c3be1e97e8c9a8ff715cd",
+      "descriptor": "assets/d/0.tij.json",
+      "format": "PNG",
+      "evidence": "OO00OO.java:221–229; O0.java:19–41,98–106",
+      "decoded_sha256": "eab47ee043ca6095f1d5e0260df96e954ee06f739d495ac96abfba3d0811747b"
+    },
+    {
+      "path": "d/0.tij1",
+      "size": 56,
+      "sha256": "3217f2ecc45243b5bdbfe8fe262dd1ae5eff86ff6a0af49c8bfda4f1c1c9b644",
+      "format": "RGB palette",
+      "evidence": "O0.java:26–31; OO00OO.java:158–196"
+    },
+    {
+      "path": "d/0.tij2",
+      "size": 56,
+      "sha256": "10b7fe1429a76e14021dd28c16ce3a6c9e72d0a1a70d1a7dd3d432836ce3b7c7",
+      "format": "RGB palette",
+      "evidence": "O0.java:26–31; OO00OO.java:158–196"
+    },
+    {
+      "path": "d/00.dat",
+      "size": 4248,
+      "sha256": "cc8f0d6c47335b4505d9115c405bd82070da27bcc497f520cbbd496565d8810b",
+      "format": "PNG",
+      "evidence": "OO00OO.java:162; O0O0O.java:487,1279–1286",
+      "decoded_sha256": "46f8069471301b4ba28153ad448028d3ff3f9923b60ce295fad18d7c24e2fe7b"
+    },
+    {
+      "path": "d/00.dat1",
+      "size": 104,
+      "sha256": "2146c961a551d0dcea4ec19702232941f891834df7eb6fb77f02f870a3119a4d",
+      "format": "RGB palette",
+      "evidence": "O0.java:26–31; OO00OO.java:158–196"
+    },
+    {
+      "path": "d/00.dat2",
+      "size": 104,
+      "sha256": "8e3a732684cdad44c3bed9641297b3e33f7e8f607275defa2b29d9c12d565982",
+      "format": "RGB palette",
+      "evidence": "O0.java:26–31; OO00OO.java:158–196"
+    },
+    {
+      "path": "d/00.dat3",
+      "size": 104,
+      "sha256": "81b9854040dabc7a0bc2d2b004cd0abef3b7f8859d000e33747e8c967af775a3",
+      "format": "RGB palette",
+      "evidence": "O0.java:26–31; OO00OO.java:158–196"
+    },
+    {
+      "path": "d/00.dat4",
+      "size": 104,
+      "sha256": "cd4962359c34ad34923e0fafad4e23edfd000b281fbab5d59920017ee6230dad",
+      "format": "RGB palette",
+      "evidence": "O0.java:26–31; OO00OO.java:158–196"
+    },
+    {
+      "path": "d/00.dat5",
+      "size": 104,
+      "sha256": "95828a995e96a18d06783e357ec904fecf71f9f6e143d40b79b93730c9ff36f5",
+      "format": "RGB palette",
+      "evidence": "O0.java:26–31; OO00OO.java:158–196"
+    },
+    {
+      "path": "d/00.dat6",
+      "size": 104,
+      "sha256": "c5b0622cfa0e56a98248bfd74a6bc5145db7ba2743c5b7fd4378e6bf2fdcceb4",
+      "format": "RGB palette",
+      "evidence": "O0.java:26–31; OO00OO.java:158–196"
+    },
+    {
+      "path": "d/00.dat7",
+      "size": 104,
+      "sha256": "2dea46c1824a6df3812e10629fad56699a11836d3489fef89548e56b08af42a0",
+      "format": "RGB palette",
+      "evidence": "O0.java:26–31; OO00OO.java:158–196"
+    },
+    {
+      "path": "d/00.dat8",
+      "size": 104,
+      "sha256": "a9d63dc32af3fcd00244fb4a7d2d48aa001c7e674d8b4061ead83442ad507f65",
+      "format": "RGB palette",
+      "evidence": "O0.java:26–31; OO00OO.java:158–196"
+    },
+    {
+      "path": "d/00.dat9",
+      "size": 104,
+      "sha256": "e88d7e4873094305bf3c18ca87a61b7bd6da77dece4e5205d89abc8549d67fd2",
+      "format": "RGB palette",
+      "evidence": "O0.java:26–31; OO00OO.java:158–196"
+    },
+    {
+      "path": "d/01.dat",
+      "size": 5083,
+      "sha256": "c7d9f6191f025ac33727db110009978e61b53332907d90e674d1da5cc86d403b",
+      "format": "PNG",
+      "evidence": "OO00OO.java:162; O0O0O.java:487,1279–1286",
+      "decoded_sha256": "e0cd08ea9f5a85fd12a0d7d97c00b86d53f98b7d17fbe2008f1d8289b87fa2ba"
+    },
+    {
+      "path": "d/02.dat",
+      "size": 4775,
+      "sha256": "c85ace55b2f990aaf41e7ee4239a59a2d875b6662fb93d591b327fe3ccf14cb7",
+      "format": "PNG",
+      "evidence": "OO00OO.java:162; O0O0O.java:487,1279–1286",
+      "decoded_sha256": "882913de6b6a5375227473e0aa7b591db4c4ca3027b078e5330960c23eadbf56"
+    },
+    {
+      "path": "d/02.dat1",
+      "size": 200,
+      "sha256": "d52f940e7cce4fc4d0516e3e95d3d071f9f7aba01f8830c8ebb47d4f796ca89a",
+      "format": "RGB palette",
+      "evidence": "O0.java:26–31; OO00OO.java:158–196"
+    },
+    {
+      "path": "d/02.dat2",
+      "size": 200,
+      "sha256": "0e6d35bf13845248b65941651196c99da62739878928ae61ec09a53ed5d75f5f",
+      "format": "RGB palette",
+      "evidence": "O0.java:26–31; OO00OO.java:158–196"
+    },
+    {
+      "path": "d/02.dat3",
+      "size": 200,
+      "sha256": "70a60c7c5577461147a1ba258c77cb346e2521ae5b9c149f6bca817a85a42c96",
+      "format": "RGB palette",
+      "evidence": "O0.java:26–31; OO00OO.java:158–196"
+    },
+    {
+      "path": "d/02.dat4",
+      "size": 200,
+      "sha256": "3efacd1493db19ef7a5eaed357378388c704fd4bf00c90b0fce98767096d73d9",
+      "format": "RGB palette",
+      "evidence": "O0.java:26–31; OO00OO.java:158–196"
+    },
+    {
+      "path": "d/02.dat5",
+      "size": 200,
+      "sha256": "e711acf538e6de95cfd50c2f367acaa24476aa24550fd83df728a0471b618539",
+      "format": "RGB palette",
+      "evidence": "O0.java:26–31; OO00OO.java:158–196"
+    },
+    {
+      "path": "d/02.dat6",
+      "size": 200,
+      "sha256": "099a1d418eecbfebea218e5b65885eb8006b8a17235c577432e930f50db4073f",
+      "format": "RGB palette",
+      "evidence": "O0.java:26–31; OO00OO.java:158–196"
+    },
+    {
+      "path": "d/02.dat7",
+      "size": 200,
+      "sha256": "5c60ca619e9ba2ecd21f4b4b937e7ba0d4b7b0b471bd189dd141995bc48fd69c",
+      "format": "RGB palette",
+      "evidence": "O0.java:26–31; OO00OO.java:158–196"
+    },
+    {
+      "path": "d/1.tij",
+      "size": 725,
+      "sha256": "94db956ce46cd8d1b9559be8cae2db5bdf563677082cc96b814059717563c18c",
+      "descriptor": "assets/d/1.tij.json",
+      "format": "PNG",
+      "evidence": "OO00OO.java:221–229; O0.java:19–41,98–106",
+      "decoded_sha256": "3f7b4bf251133495a79e3c754cd344f89a16bd4a6a7b29b4a1ae5ab74646445c"
+    },
+    {
+      "path": "d/1.tij1",
+      "size": 56,
+      "sha256": "29317a4c3937967b4bdaa43febc7060eb46bf427446a8d4a054f249e0a38d619",
+      "format": "RGB palette",
+      "evidence": "O0.java:26–31; OO00OO.java:158–196"
+    },
+    {
+      "path": "d/1.tij2",
+      "size": 56,
+      "sha256": "9e0ca6440651a4e5de006d0eb8a024d5ac22a33d545ea851b47007f6cbe2abf8",
+      "format": "RGB palette",
+      "evidence": "O0.java:26–31; OO00OO.java:158–196"
+    },
+    {
+      "path": "d/2.tij",
+      "size": 667,
+      "sha256": "9832c8795a053fe78f674b4c580e6f0093a4f7b0f6a116c16c2f9f1e1da67a2b",
+      "descriptor": "assets/d/2.tij.json",
+      "format": "PNG",
+      "evidence": "OO00OO.java:221–229; O0.java:19–41,98–106",
+      "decoded_sha256": "3c765b15c5d77b6c0902273ddca695c1bcf83cec60438d5f740fd4e72f403bf6"
+    },
+    {
+      "path": "d/2.tij1",
+      "size": 56,
+      "sha256": "dfeec61733b9d5c341826535f76e0a2d92ba3aa58f9e7cb4a3a37aaa53879606",
+      "format": "RGB palette",
+      "evidence": "O0.java:26–31; OO00OO.java:158–196"
+    },
+    {
+      "path": "d/3.tij",
+      "size": 502,
+      "sha256": "d5595e2630f6ebfe7826856b946ae575d911f8b151d08daac9fb86a7a744b6d0",
+      "descriptor": "assets/d/3.tij.json",
+      "format": "PNG",
+      "evidence": "OO00OO.java:221–229; O0.java:19–41,98–106",
+      "decoded_sha256": "eece24a95346c91304e89520c514b479dd7362c8750ad0442e572348613b6fd4"
+    },
+    {
+      "path": "d/3.tij1",
+      "size": 56,
+      "sha256": "96786a48fa0c96b8f3411f8cb8e6afd51c7caf92120090ff71d9b3bac611fd49",
+      "format": "RGB palette",
+      "evidence": "O0.java:26–31; OO00OO.java:158–196"
+    },
+    {
+      "path": "d/3.tij2",
+      "size": 56,
+      "sha256": "7bd8ae09b1822d76d10dfe4ce375d1a26a59efa6017192f71cb1767415aa0e8a",
+      "format": "RGB palette",
+      "evidence": "O0.java:26–31; OO00OO.java:158–196"
+    },
+    {
+      "path": "d/4.tij",
+      "size": 414,
+      "sha256": "683be762e1ac4c9b908ad1e7fec9c929aac3ba58a9b6a6483689763deeae6dc9",
+      "descriptor": "assets/d/4.tij.json",
+      "format": "PNG",
+      "evidence": "OO00OO.java:221–229; O0.java:19–41,98–106",
+      "decoded_sha256": "76340dd64b02a87232287d2bc3bda4f470205d37bdfb6a10b3ff7aed641dc66f"
+    },
+    {
+      "path": "d/4.tij1",
+      "size": 56,
+      "sha256": "93541c60af075e4655e4c23ca9910ac7f5810262526a2861597f908a6e42197a",
+      "format": "RGB palette",
+      "evidence": "O0.java:26–31; OO00OO.java:158–196"
+    },
+    {
+      "path": "d/5.tij",
+      "size": 380,
+      "sha256": "820787a4b793ad0a6ef46b18509297eba838a337f509a67ae595c6433f64914c",
+      "descriptor": "assets/d/5.tij.json",
+      "format": "PNG",
+      "evidence": "OO00OO.java:221–229; O0.java:19–41,98–106",
+      "decoded_sha256": "a28ea09a60ac11cb6fc1ace7b1e63aa3c2e9a4087dc0aaecdfb00698bda824ad"
+    },
+    {
+      "path": "d/5.tij1",
+      "size": 56,
+      "sha256": "cfcd2488df1475ab08c6dd89fb4e769016ecf5f8bb763c5f140a4e3a9d58d614",
+      "format": "RGB palette",
+      "evidence": "O0.java:26–31; OO00OO.java:158–196"
+    },
+    {
+      "path": "d/6.tij",
+      "size": 158,
+      "sha256": "2cf469c122457df57982c149a982e8268ca1843efaaf98548fe630eca81c93a8",
+      "descriptor": "assets/d/6.tij.json",
+      "format": "PNG",
+      "evidence": "OO00OO.java:221–229; O0.java:19–41,98–106",
+      "decoded_sha256": "395185daf6d94ed5bdc0b0f9775a6b87e3e3f02a6a1151c6d9480b3dff7de33f"
+    },
+    {
+      "path": "d/6.tij1",
+      "size": 56,
+      "sha256": "f564de786bcf3020319595e18aebf747937a83de1b4034d21305467f0eada7e2",
+      "format": "RGB palette",
+      "evidence": "O0.java:26–31; OO00OO.java:158–196"
+    },
+    {
+      "path": "t/ch.dat",
+      "size": 889,
+      "sha256": "435c2e229bb61636710e2a5987f397dbe14a01e6357b836b3d6daefc2d753e48",
+      "format": "UTF-8",
+      "decoded_sha256": "01e0a58a32f444c212c45f571d1ae2e301314f20a8f68af31d2238d14c894a48",
+      "evidence": "O0O0O.java:431,1233,1279–1286; OO00OO.java:114; O000O0O.java:113"
+    },
+    {
+      "path": "t/help.dat",
+      "size": 1563,
+      "sha256": "9c912d2fd68eb64d928168e28a276fae701b50ab88b5d284ac0d525313d8ab87",
+      "format": "UTF-8",
+      "decoded_sha256": "7db4aeffc0482b16dcc1a3050c1f923ec4b84fbf2dfe6ab63affb02399909ac4",
+      "evidence": "O0O0O.java:431,1233,1279–1286; OO00OO.java:114; O000O0O.java:113"
+    },
+    {
+      "path": "t/list.dat",
+      "size": 1579,
+      "sha256": "77f4e4ad544ad2a9cbdfbb1d39f5cf0623100592f1ff01190ab1ec2bdb50845e",
+      "format": "UTF-8",
+      "decoded_sha256": "34a05530347aadd889307ce4402a3fabbd8730bbc75801e3ffa001cf086cbb66",
+      "evidence": "O0O0O.java:431,1233,1279–1286; OO00OO.java:114; O000O0O.java:113"
+    },
+    {
+      "path": "csys/5back.dat",
+      "size": 823,
+      "sha256": "866eb23875cf2f25e9d0217c8fa7993720a3ff3d206ca2b613c54a18b96749d2",
+      "format": "PNG",
+      "evidence": "OO00OO.java:162; O0O0O.java:487,1279–1286",
+      "decoded_sha256": "04beca5a93c682e922ebb88a7fd46de2c510e01e81c82abce8073f91db743f91"
+    },
+    {
+      "path": "csys/arr.dat",
+      "size": 199,
+      "sha256": "09f9662b43e4a5a00e38c15b9e24d2fac9eaef567c2158120716d7b2202fc23a",
+      "format": "PNG",
+      "evidence": "OO00OO.java:162; O0O0O.java:487,1279–1286",
+      "decoded_sha256": "9dc82a96180661ae792d36d8cb349df5a6019e398961ff6772b7a0a50762653e"
+    },
+    {
+      "path": "csys/auto.dat",
+      "size": 459,
+      "sha256": "fc86d772310ae532cec65123469e0948d37a7f00464088a15c7d59acbf899591",
+      "format": "PNG",
+      "evidence": "OO00OO.java:162; O0O0O.java:487,1279–1286",
+      "decoded_sha256": "4201b4434b8a43543c808b6b4bb4e53f5bf6e7becc9ce7607ce6c558c283e26b"
+    },
+    {
+      "path": "csys/blood.dat",
+      "size": 234,
+      "sha256": "aa255606c94d5f5baa5a5dc85a721ad6653171ca977fcc44ab2ead0b5693cd53",
+      "format": "PNG",
+      "evidence": "OO00OO.java:162; O0O0O.java:487,1279–1286",
+      "decoded_sha256": "1b991ecdbd6afd27cd1b2f73cf8788fd3cdc559ba9dca15e5b913aed267effb3"
+    },
+    {
+      "path": "csys/charback.dat",
+      "size": 741,
+      "sha256": "1ba3a0204592c8a4784fed7f0578735f53c91e88b92a75773082f69a103d894c",
+      "format": "PNG",
+      "evidence": "OO00OO.java:162; O0O0O.java:487,1279–1286",
+      "decoded_sha256": "19d5f525458835e5282ca46a62a58abcb5d8c0994c3dfc105cf1334887b0e7c2"
+    },
+    {
+      "path": "csys/damage.dat",
+      "size": 748,
+      "sha256": "124995c90ae3e4872e1c0bd7604de19cfc694cacf51ff65294b42a8a1e18bada",
+      "format": "PNG",
+      "evidence": "OO00OO.java:162; O0O0O.java:487,1279–1286",
+      "decoded_sha256": "5b3fca2a67cb2ad441ecb66ea968df99e287f4285679015262c19e452b15ec95"
+    },
+    {
+      "path": "csys/deplugin.dat",
+      "size": 685,
+      "sha256": "f61686ca91ab39d4ac4e49ffba0f0e190b93de984acef403f2957033e2b398ff",
+      "format": "PNG",
+      "evidence": "OO00OO.java:162; O0O0O.java:487,1279–1286",
+      "decoded_sha256": "af5c1ef983fd15f108ca6f028e521d1be0cc1c0976f3bad006dd3fc48385c7ad"
+    },
+    {
+      "path": "csys/dh.dat",
+      "size": 309,
+      "sha256": "051b279786900aca642af537a711a171692f93aa9df1f431a3822b23079018aa",
+      "format": "PNG",
+      "evidence": "OO00OO.java:162; O0O0O.java:487,1279–1286",
+      "decoded_sha256": "e9552b2a761b2a0768e59d158db7ce596886425cf3ae23a92283b8435ccd050d"
+    },
+    {
+      "path": "csys/face.dat",
+      "size": 10209,
+      "sha256": "0c3e9d4147105dfc216d35402fda4be15cfe5cf224a967f7c801ef26aae1dc35",
+      "format": "PNG",
+      "evidence": "OO00OO.java:162; O0O0O.java:487,1279–1286",
+      "decoded_sha256": "d4cb5bba6fc3f7863c18bf82d650e94aa1863a2f5167c4a2014adb6ff5d172bb"
+    },
+    {
+      "path": "csys/fback.dat",
+      "size": 1950,
+      "sha256": "b1981588c2ac835c48f89d81c91689f44051ce350e7f94bafd23ac0d102aedc7",
+      "format": "PNG",
+      "evidence": "OO00OO.java:162; O0O0O.java:487,1279–1286",
+      "decoded_sha256": "6a52bfc796545b7d865305298649bde16c714d0241062084cf790441b7f2ef6a"
+    },
+    {
+      "path": "csys/first.dat",
+      "size": 3599,
+      "sha256": "fe76b53901cc03755c78ade9e2a6bbe00f47af8a1313803b74c3b082ddf2ccdb",
+      "format": "PNG",
+      "evidence": "OO00OO.java:162; O0O0O.java:487,1279–1286",
+      "decoded_sha256": "d60d02ee534666c4fa6651586f105d6fd15303a86d24c07fe3f7608801309294"
+    },
+    {
+      "path": "csys/fmenu.dat",
+      "size": 2616,
+      "sha256": "530066fade134d5ba94fe32ddb44f5c252b7dfb5ef8714384d7e2d10f237e30c",
+      "format": "PNG",
+      "evidence": "OO00OO.java:162; O0O0O.java:487,1279–1286",
+      "decoded_sha256": "01434ff7c9057ea72e89dac238497d9fd9af07669f6cb9b6d4a0352454d1f13c"
+    },
+    {
+      "path": "csys/frame1.dat",
+      "size": 801,
+      "sha256": "e365cc863e22ef76970530bbccc111689f468ada71a80f369205c28e137f0fe2",
+      "format": "PNG",
+      "evidence": "OO00OO.java:162; O0O0O.java:487,1279–1286",
+      "decoded_sha256": "3f1c594cac9b3b47b664d2f98857629c11eb7886bc3ead8f4c95b6b83830f87c"
+    },
+    {
+      "path": "csys/frame2.dat",
+      "size": 380,
+      "sha256": "13525231477c2dbc9e94c2e8f330cdf031a414935033c4c93380ef7df6c140a4",
+      "format": "PNG",
+      "evidence": "OO00OO.java:162; O0O0O.java:487,1279–1286",
+      "decoded_sha256": "0956e33af46e32dfca815141fb5c2c298a9cce4d01f154286adf38d49de03f00"
+    },
+    {
+      "path": "csys/frame3.dat",
+      "size": 1461,
+      "sha256": "c209911c43fc6f6d69932013de395e90e90f058c59dc50448cd17fcbb1b04692",
+      "format": "PNG",
+      "evidence": "OO00OO.java:162; O0O0O.java:487,1279–1286",
+      "decoded_sha256": "1b3ff4da52c5fcb9144f13425c201e57a9ddfd0d71b0feb0b15f3483aac5c4f1"
+    },
+    {
+      "path": "csys/frame4.dat",
+      "size": 1172,
+      "sha256": "11584dd1c033ef1cf53d5e8f05843228667b025fde0b7f458e3790249ea7cff8",
+      "format": "PNG",
+      "evidence": "OO00OO.java:162; O0O0O.java:487,1279–1286",
+      "decoded_sha256": "88b18fc09b0676a2606f8e9ee258ceb66faa54574cefeac7d79548196e875139"
+    },
+    {
+      "path": "csys/ico.dat",
+      "size": 4084,
+      "sha256": "f12cbd7fa46b205eef73401ff4b42c7dbf3212763736ea7104a10fb0b0157baa",
+      "format": "PNG",
+      "evidence": "OO00OO.java:162; O0O0O.java:487,1279–1286",
+      "decoded_sha256": "7bd5d9563fb5beb90f258b6b424d66ef1ad018e485308a9095080c99cf2ff171"
+    },
+    {
+      "path": "csys/item.dat",
+      "size": 6815,
+      "sha256": "e25ecd97db4b96353194f2af9e9e9a9828811fd3b8db5051df77a06072bdc4d1",
+      "format": "PNG",
+      "evidence": "OO00OO.java:162; O0O0O.java:487,1279–1286",
+      "decoded_sha256": "8b1dd897a45c7b9595df0203ba3055d1f2b846113d72da554ce4ceabe7c9f044"
+    },
+    {
+      "path": "csys/item2.dat",
+      "size": 5082,
+      "sha256": "1da03a1f8e006cfaab5e2b608100a598c8d7cbed91295a1c86fe541194c5cbf2",
+      "format": "PNG",
+      "evidence": "OO00OO.java:162; O0O0O.java:487,1279–1286",
+      "decoded_sha256": "36a67b8bc957f03416c6b8ccfd6f2d9952d6251762f9a398a96a4551727f9bc6"
+    },
+    {
+      "path": "csys/jd0.dat",
+      "size": 170,
+      "sha256": "210caab7d4a32e21f9a2ef8b541f65a740ac11ff20fe69e7f3530d1e12975221",
+      "format": "PNG",
+      "evidence": "OO00OO.java:162; O0O0O.java:487,1279–1286",
+      "decoded_sha256": "ae485cc552a15011833899313cddd46d2daf1b1797ef9bcc87889a61cc246079"
+    },
+    {
+      "path": "csys/jd1.dat",
+      "size": 170,
+      "sha256": "3649dc93c39cec2e5356a3e4e686aa28917feb0e3f354e0cbe414f98230dd423",
+      "format": "PNG",
+      "evidence": "OO00OO.java:162; O0O0O.java:487,1279–1286",
+      "decoded_sha256": "c9aed161991812ce80d85d2ed3fd159f6a114677a1f71fabc56cd48ce9bea2c9"
+    },
+    {
+      "path": "csys/loading1.dat",
+      "size": 335,
+      "sha256": "c317e4ec6ffe5ac1cc5ae76ab12b44c49e45a52c97ec3043d0b816d43d30bb0f",
+      "format": "PNG",
+      "evidence": "OO00OO.java:162; O0O0O.java:487,1279–1286",
+      "decoded_sha256": "af9fe5c0dd4cb6bbeb69bbaaca2cdedba00ad9d2f4d774a0316455d199978c68"
+    },
+    {
+      "path": "csys/loading2.dat",
+      "size": 697,
+      "sha256": "d956550fc1a5dbe58f9154376f1bbf59e73bf6e2af7f242e1091871273f05c29",
+      "format": "PNG",
+      "evidence": "OO00OO.java:162; O0O0O.java:487,1279–1286",
+      "decoded_sha256": "d3bfb1c5af416cb2ba1ae435b192abebbd48c0b61fb7de4446095e01a1bc7c63"
+    },
+    {
+      "path": "csys/loading3.dat",
+      "size": 108,
+      "sha256": "ca11aded1d884755e4874569658d118123df12cbf8fdaff1c828f0bf6689c342",
+      "format": "PNG",
+      "evidence": "OO00OO.java:162; O0O0O.java:487,1279–1286",
+      "decoded_sha256": "789496b1f39638038a6a9eb9d0e95cd8478920cff988e6f97a7a6b283acf0881"
+    },
+    {
+      "path": "csys/menu.dat",
+      "size": 237,
+      "sha256": "36443ead6da165f578c7471727b5d8a4386cc27b2a24a9c882672a59442e065e",
+      "format": "PNG",
+      "evidence": "OO00OO.java:162; O0O0O.java:487,1279–1286",
+      "decoded_sha256": "4dc59e63eecefb35976849abe7ebdb8a44af086ea573dfc624f94b704460dc67"
+    },
+    {
+      "path": "csys/mframe0.dat",
+      "size": 456,
+      "sha256": "09c3c3a86da2de9fb57d31f1b3b8adf26688eaf3d9a603f1b2042922eb237dfd",
+      "format": "PNG",
+      "evidence": "OO00OO.java:162; O0O0O.java:487,1279–1286",
+      "decoded_sha256": "16514ffa44cc992b67144f258434c16b7f7ae3dc52d1dcfa95503ea7576bdfff"
+    },
+    {
+      "path": "csys/mframe1.dat",
+      "size": 389,
+      "sha256": "59aaef954d1a022fe8aae051b1ba74f6c4d142db1904ae971b49a590c1eafb16",
+      "format": "PNG",
+      "evidence": "OO00OO.java:162; O0O0O.java:487,1279–1286",
+      "decoded_sha256": "3d82be518b623c4c52a0d4c523ac8cd10afc0d13f817762ce19a16a8b498dcd2"
+    },
+    {
+      "path": "csys/mframe2.dat",
+      "size": 335,
+      "sha256": "7b4da6ae9ee5d66fded68598aa9e0f9349a98bf03cc33f526d44c44bf439e1ad",
+      "format": "PNG",
+      "evidence": "OO00OO.java:162; O0O0O.java:487,1279–1286",
+      "decoded_sha256": "e345f0181d5573f5a107449f5d5715a03aa71c7e5072bd8d94c9a0f2f524b291"
+    },
+    {
+      "path": "csys/mframe3.dat",
+      "size": 177,
+      "sha256": "bd62c365b788441cc434abea3027aaeefa85b958264bf95ba55b62ec854a64fb",
+      "format": "PNG",
+      "evidence": "OO00OO.java:162; O0O0O.java:487,1279–1286",
+      "decoded_sha256": "c45da806a01acc0b681181fffab4e11ff6aef91359efcba59b7973734baa6e2f"
+    },
+    {
+      "path": "csys/mframe4.dat",
+      "size": 145,
+      "sha256": "9a2b6bb6e2341f9b568d1055062042a6d3c1e94b8de01c1be213d717d5a65898",
+      "format": "PNG",
+      "evidence": "OO00OO.java:162; O0O0O.java:487,1279–1286",
+      "decoded_sha256": "ee885163fefc7e8d6b30ee3bdd122f08436dec7ee0a12a61b6612b226101fd28"
+    },
+    {
+      "path": "csys/mframe5.dat",
+      "size": 143,
+      "sha256": "dc86374675f13711b26fc86e985cced177dafa80c717ee267c987bf44d3a1c96",
+      "format": "PNG",
+      "evidence": "OO00OO.java:162; O0O0O.java:487,1279–1286",
+      "decoded_sha256": "a18a9fed67a55f28ebe00a020b04274caa070dec851538062a3a17f9a91d7c79"
+    },
+    {
+      "path": "csys/mm1.dat",
+      "size": 7257,
+      "sha256": "f7cde4e1a5d4a28b7d4afa7900390034e3a32045900a239f049ee43b573eb22a",
+      "format": "PNG",
+      "evidence": "OO00OO.java:162; O0O0O.java:487,1279–1286",
+      "decoded_sha256": "86327379572bb843dd670a024ffc3637babaa282343bc3c6b2c2214a8d55db35"
+    },
+    {
+      "path": "csys/mm2.dat",
+      "size": 6472,
+      "sha256": "a32a3cd69af740e42c92f2ded591ed8d2d591b0fdb178ac5b30e653a057e1277",
+      "format": "PNG",
+      "evidence": "OO00OO.java:162; O0O0O.java:487,1279–1286",
+      "decoded_sha256": "d79d27023087f70f1461ca1b01c6cf4dbd651cea81c3697e893b8a46a5c1996d"
+    },
+    {
+      "path": "csys/mmy1.dat",
+      "size": 777,
+      "sha256": "b4cf8208e25740ba0bed368d606b8fdc067fe13d24aa668fa91c3b60128c1723",
+      "format": "PNG",
+      "evidence": "OO00OO.java:162; O0O0O.java:487,1279–1286",
+      "decoded_sha256": "76410fe27cc9f111c43edc347485dee40722f404a827a29792eb99311f2b551f"
+    },
+    {
+      "path": "csys/mmy2.dat",
+      "size": 848,
+      "sha256": "fd6802c18aa3820a55e12aebc8ae97db386b07c04695747d73e8c83736b237f1",
+      "format": "PNG",
+      "evidence": "OO00OO.java:162; O0O0O.java:487,1279–1286",
+      "decoded_sha256": "d628b1f2b77a3f29626f5f9922d72374bb7abe6ce65c4482e5ed9a4554e05309"
+    },
+    {
+      "path": "csys/mp.dat",
+      "size": 896,
+      "sha256": "3fd963159e1c07a347869b915132de3182584e647829ee630e32682fb6255505",
+      "format": "PNG",
+      "evidence": "OO00OO.java:162; O0O0O.java:487,1279–1286",
+      "decoded_sha256": "fe64bcbc6f87ca4f6ab5b3c4b994cf21a3b633aeda6db29fee058cf67578bcea"
+    },
+    {
+      "path": "csys/n5.dat",
+      "size": 453,
+      "sha256": "4b6986734539edab51152cabbe40f3d6fc5caed95857e1378ca906f5fae20516",
+      "format": "PNG",
+      "evidence": "OO00OO.java:162; O0O0O.java:487,1279–1286",
+      "decoded_sha256": "5469124f88f69685eee42768c555365748260ce3794a114db7d8fcdfc7b69f13"
+    },
+    {
+      "path": "csys/num.dat",
+      "size": 682,
+      "sha256": "54d9ef10be81d7aa75e9b7a7c52bc66dddeb5363666689c1ec9147ea7d242072",
+      "format": "PNG",
+      "evidence": "OO00OO.java:162; O0O0O.java:487,1279–1286",
+      "decoded_sha256": "358f6c5b7046bdf98812290d9c10d3c5b0d58bd01bdcaf7b2acec6b315413055"
+    },
+    {
+      "path": "csys/p.dat",
+      "size": 298,
+      "sha256": "76c8cbe561d1d7ffea1bfee58e869dd3024e02a8763ea1493b18d5071d1e6f08",
+      "format": "PNG",
+      "evidence": "OO00OO.java:162; O0O0O.java:487,1279–1286",
+      "decoded_sha256": "caeed8881ad171d189429bc8532a6990def16128827a737406c3b11d45dbd766"
+    },
+    {
+      "path": "csys/sa.dat",
+      "size": 1002,
+      "sha256": "acf444527e8075f193759bbe64abf80b218a95bce767c4010cefc6b603d94a17",
+      "format": "PNG",
+      "evidence": "OO00OO.java:162; O0O0O.java:487,1279–1286",
+      "decoded_sha256": "55466885554b1eef1db49f963d4916079d0270283b071ac3a7eaa8303536b555"
+    },
+    {
+      "path": "csys/si.dat",
+      "size": 468,
+      "sha256": "cbefbca3da2e90e92ff16ce3d486e2bc46cd54a7ff7fe61f2b713d2955ebcf9a",
+      "format": "PNG",
+      "evidence": "OO00OO.java:162; O0O0O.java:487,1279–1286",
+      "decoded_sha256": "47254b7273c3ce63347f9ce6c70b4792bb15e817e49e3d04c38c804d01d4f7ba"
+    },
+    {
+      "path": "csys/tou3.dat",
+      "size": 207,
+      "sha256": "06a476ff8d481a60f64bfd3987ad235341c629988230ceec846fde80c0bd1d89",
+      "format": "PNG",
+      "evidence": "OO00OO.java:162; O0O0O.java:487,1279–1286",
+      "decoded_sha256": "a3d031d91a1cddc501ca5490475134cf2d6698afb15ca9cc323a7cbb234854d3"
+    },
+    {
+      "path": "csys/tou5.dat",
+      "size": 206,
+      "sha256": "59bd36895ef8c2c354f3751b3be432849f656a64a52bc55e0e6420f97ec25ce7",
+      "format": "PNG",
+      "evidence": "OO00OO.java:162; O0O0O.java:487,1279–1286",
+      "decoded_sha256": "038e67c77ec6ffc664062f9dd9e19d67d7bd0d45adc56af122dc01402d96d02a"
+    },
+    {
+      "path": "csys/tou7.dat",
+      "size": 207,
+      "sha256": "f835771d5a62468cafc9b4efbadee902c9e081140ad053cf52e400c709c2a11c",
+      "format": "PNG",
+      "evidence": "OO00OO.java:162; O0O0O.java:487,1279–1286",
+      "decoded_sha256": "3f6b580067fcfc50a5bfa53808e9d9d981389d1d83d3e4dfe306b18184cb5812"
+    },
+    {
+      "path": "csys/toua.dat",
+      "size": 161,
+      "sha256": "82892424b9ac11da749d01a0fd4f8115a865adc743dc1b3765cd54ca5210ff57",
+      "format": "PNG",
+      "evidence": "OO00OO.java:162; O0O0O.java:487,1279–1286",
+      "decoded_sha256": "971361a22e4f1dda785048b372f9f5c743029c7d7f257c9a0cacbf26179e50a6"
+    },
+    {
+      "path": "csys/ver.dat",
+      "size": 26,
+      "sha256": "58b1a3c89f88ef48566b1e1bded172c565c26c27e6cea20e3fcc7dcb55ce07b9",
+      "format": "UTF-8",
+      "decoded_sha256": "04f2d7309d293d8f090c88f18663d8e96cfcbf62ac0315d3639ead451fca803e",
+      "evidence": "O0O0O.java:431,1233,1279–1286; OO00OO.java:114; O000O0O.java:113"
+    },
+    {
+      "path": "csys/frame.dat",
+      "size": 1656,
+      "sha256": "0e291e4ab133a1a713db0db29a3540c1d6bc93cd0814948ea8949b6b76f5a376",
+      "format": "PNG",
+      "evidence": "OO00OO.java:162; O0O0O.java:487,1279–1286",
+      "decoded_sha256": "4ab703e9bf1678a65cc645067f604da9d04b675a15d596c3ca8d9692eaeb641c"
+    },
+    {
+      "path": "csys/jd.dat",
+      "size": 235,
+      "sha256": "b6b56d907510ea8171760bd2d1a267d14bd73e218a8f017bcde239e8904ce572",
+      "format": "PNG",
+      "evidence": "OO00OO.java:162; O0O0O.java:487,1279–1286",
+      "decoded_sha256": "43cb4ab1bb90ddeb4e0ee4cc06772eb108ab557e9d17865bfbad43f73ced4e00"
+    },
+    {
+      "path": "csys/cover2.dat",
+      "size": 2542,
+      "sha256": "65ee3b2a16c2d19ba8696f1d0c1a8ad4a0f7b0297c3844511cf20079cd11e3de",
+      "format": "PNG",
+      "evidence": "OO00OO.java:162; O0O0O.java:487,1279–1286",
+      "decoded_sha256": "9bfb53b77a3d3e29280d3841d678717b5610ebed13c62d2acf632c0d3203e0ad"
+    },
+    {
+      "path": "csys/cover0.dat",
+      "size": 39149,
+      "sha256": "8c094e4b28175e72921e70c2abd5f1817f72120ab4e561330469887af9863cda",
+      "format": "PNG",
+      "evidence": "OO00OO.java:162; O0O0O.java:487,1279–1286",
+      "decoded_sha256": "6bf9b86b10accfab05dab8360c0caf450e9540920229b7ce16688785dbe84fa9"
+    },
+    {
+      "path": "csys/cover1.dat",
+      "size": 1038,
+      "sha256": "113e2247b290637e47b09b95ebd7d130917a496746769945c4c4d01ed52c4678",
+      "format": "PNG",
+      "evidence": "OO00OO.java:162; O0O0O.java:487,1279–1286",
+      "decoded_sha256": "53f997d0b2d627b6196501bf9072a61afd24d382a13fdc22fb98f8d33761a184"
+    }
+  ]
+}

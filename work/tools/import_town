@@ -1,0 +1,81 @@
+#!/usr/bin/env python3
+"""Import approved field notes without writing to the research tree."""
+import csv
+import json
+import re
+from pathlib import Path
+
+W=Path(__file__).resolve().parents[1]
+R=W/'research/闪光镇'
+S=W/'data/src'
+S.mkdir(exist_ok=True)
+def save(name,rows):
+    (S/(name+'.json')).write_text(json.dumps(rows,ensure_ascii=False,indent=2)+'\n')
+def read(path):
+    for i,line in enumerate(path.read_text().splitlines()[1:],2):
+        if line and not line.startswith('#') and '\t' in line:
+            yield i,line.split('\t')
+def src(file,i):
+    return f'work/research/闪光镇/{file}:{i}'
+def row(id,source,**fields):
+    return dict(id=str(id),source=source,**fields)
+def numbered(name,path):
+    rows=[]
+    for i,cols in read(path):
+        rows.append(row(i,src(path.name,i),fields=cols))
+    save(name,rows)
+numbered('systems',R/'systems.tsv')
+save('dialogue',[row(i,src('dialogue.tsv',i),time=c[0],speaker=c[1],text=c[2],frame=c[3],status=c[4]) for i,c in read(R/'dialogue.tsv')])
+maps=[
+('hut','时光小屋',11,13,4,20,[(2,1,16,4,2)]),
+('east','闪光镇东路',15,13,3,29,[(1,1,0,5,4),(9,1,128,5,4)]),
+('market','光芒市场',20,20,3,45,[(12,1,128,5,4),(13,8,0,5,4),(1,5,64,3,2)]),
+('school','宠物学校',18,18,4,62,[(2,1,64,7,2),(4,7,65,3,2),(10,7,65,3,2)]),
+('wild','原野怪区',13,15,3,79,[(0,3,40,2,4),(10,5,40,2,4)]),
+('north','闪光镇北',13,16,3,91,[(1,1,40,3,4),(8,1,40,3,4)]),
+('mayor','罗克萨斯家',15,20,4,105,[(1,1,64,6,3),(11,8,65,3,2)]),
+('ruins','后闪光镇东路',15,13,3,29,[(1,1,0,5,4),(9,1,88,4,2)]),
+('road','通往闪光平原',11,14,3,116,[(3,1,64,4,3)]),
+('plaza','闪耀广场',25,14,3,130,[(3,1,128,5,4),(16,1,0,5,4)]),('business','商业区',15,14,3,72,[(2,1,64,4,3),(8,1,0,5,3)])]
+save('maps',[row(k,('work/research/闪光平原/map_layouts.md:'+str(37 if k=='plaza' else 72)) if k in ('plaza','business') else src('map_layouts.md',line),name=n,w=w,h=h,tileset=t,buildings=b,layout_source='【推测】按取证相对方位重构格位、建筑和碰撞；广场仅录得局部') for k,n,w,h,t,line,b in maps])
+names={n:k for k,n,*_ in maps}
+links=[('hut',0,8,'east',4,5),('east',0,9,'market',18,14),('market',5,19,'school',15,2),('school',9,17,'wild',7,1),('market',5,0,'north',6,14),('mayor',7,19,'ruins',4,5),('ruins',14,8,'road',1,10),('road',5,1,'plaza',14,12),('plaza',0,7,'business',14,7),('ruins',0,9,'market',18,14)]
+portals=[]
+for i,(a,x,y,b,u,v) in enumerate(links):
+    for j,(scene,px,py,dest,ax,ay) in enumerate([(a,x,y,b,u,v),(b,u,v,a,x,y)]):
+        if j and a=='ruins' and b=='market': continue
+        # Arrival on the adjacent tile prevents looping back on the next step.
+        w,h=next((m[2],m[3]) for m in maps if m[0]==dest)
+        sx=ax+1 if ax< w-2 else ax-1
+        portals.append(row(2101+i*10+j,src('map_layouts.md',next(m[5] for m in maps if m[0]==scene)),scene=scene,x=px,y=py,dest=dest,arrival=[sx,ay]))
+save('portals',portals)
+coords=[(7,7),(8,6),(14,12),(15,5),(10,11),(4,10),(4,11),(2,15),(9,15),(2,16),(8,4),(2,4),(4,8),(12,8),(16,10),(2,14),(3,8),None,None,(6,6),(10,4),(2,5),None,(5,9),(2,4),(5,4),(9,4),(12,4),(3,9),(4,11),(6,11),(11,9),(12,12),(12,5),(8,8),(9,9),(3,5),(7,5),(8,7),(10,7),(12,7),(2,8),(15,8),(19,8),(6,12)]
+sprites=[5102,129,2006,2005,18,2015,5108,5109,5110,18,2007,5113,161,156,18,18,18,5119,117,251,18,18,5124,2000,5126,2016,5128,5129,2007,5131,5132,2056,5134,18,5136,427,2004,5139,2013,5141,2017,2036,2000,2035,18]
+npcs=[]
+for (i,c),pos,sprite in zip(read(R/'npc_roster.tsv'),coords,sprites,strict=True):
+    scene=next(k for n,k in names.items() if c[1].startswith(n))
+    name=c[0].split('(')[0].split('/')[0].replace('□师.罗伯特','牧师.罗伯特')
+    npcs.append(row(i,src('npc_roster.tsv',i),name=name,scene=scene,pos=pos,sprite=sprite,facing=0,location=c[2],appearance=c[3],mark=c[4],placement='【推测】格位与朝向',confidence='低' if i in (38,43) else '【占位】' if sprite>=5100 else '高',reference=c[-1]))
+save('npcs',npcs)
+# Each trigger consumes its own portion of the recording; battle victories are separate.
+steps=[('east',0,2,15,10),('east',2,16,22,17),('market',4,23,31,17),('market',4,32,43,25),('market',5,44,51,32),('school',0,61,66,40),('school',12,67,72,47),('school',12,93,101,47),('north',0,102,113,56),('east',0,124,142,63),('mayor',25,152,162,70),('road',0,165,170,78),('plaza',0,171,174,78)]
+rewards={2:(120,20,{}),3:(160,30,{'三品.闪光剑':1,'一品.闪光金属':2,'一品.闪光木':1}),4:(85,15,{'二品.闪光衬衫':1,'新手工资卡':1}),6:(0,0,{'跳跳猪':1}),7:(410,60,{'飞行之羽':10}),10:(327,15,{'乡村骑士资格证':1,'坐骑：小马':1})}
+quests=[]
+for i,(scene,npc,lo,hi,l) in enumerate(steps):
+    xp,silver,items=rewards.get(i,(0,0,{}))
+    quests.append(row(i,src('quest_flow.md',l),scene=scene,npc=npc,previous=i-1,dialogue=list(range(lo,hi+1)),kills=5 if i==7 else 0,xp=xp,silver=silver,items=items))
+save('quests',quests)
+chests=[(6,53,55,{'赠品.新手锻造宝石':3,'神秘精灵宝箱':10}),(16,73,76,{'宠物命名卡':1}),(17,79,82,{'三品.闪光头带':1}),(18,84,87,{'一品.生命球':1}),(22,114,117,{'三品.钻石星辰徽章':1}),(23,119,121,{'飞行之羽':10}),(35,148,151,{'三品.镶银长裤':1}),(11,0,-1,{})]
+save('chests',[row(n,src('quest_flow.md',88+i),dialogue=list(range(lo,hi+1)),items=items,known=i<7) for i,(n,lo,hi,items) in enumerate(chests)])
+items=set(k for q in quests for k in q['items'])|{k for *_,d in chests for k in d}|{'高级精灵球','符文(攻击)','符文(火焰)','宠物诱饵'}
+save('items',[row(n,next((q['source'] for q in quests if n in q['items']),next((src('quest_flow.md',88+i) for i,(_,_,_,d) in enumerate(chests) if n in d),src('systems.tsv',43 if n=='高级精灵球' else 44 if n=='宠物诱饵' else 19))),grade=n.split('.')[0] if '品.' in n else '',attack=42 if n=='三品.闪光剑' else 0,defense={'二品.闪光衬衫':5,'三品.闪光头带':6,'三品.钻石星辰徽章':5,'三品.镶银长裤':7,'一品.生命球':1}.get(n,0),hp={'二品.闪光衬衫':12,'三品.闪光头带':15,'三品.钻石星辰徽章':12,'三品.镶银长裤':17,'一品.生命球':5}.get(n,0),equipment='品.' in n and any(w in n for w in ('剑','衬衫','头带','生命球','徽章','长裤'))) for n in sorted(items)])
+B='【平衡】闪光镇普通玩家曲线，独立于录像角色面板和伤害'
+save('levels',[row(i,B,threshold=v,hp=85+(i-1)*22,attack=10+(i-1)*4,defense=4+(i-1)*2) for i,v in enumerate([0,50,120,280,600,1050,1650,2450],1)])
+save('formulas',[row('town',B,variance=.12,critical=.06,multiplier=1.5,defense_factor=.5,weapon_factor=.35,skill_factor=1.35,pet_attack=8,escape=.7,capture=.55,encounter_steps=3,upgrade_chance=[1,1,1],upgrade_bonus=[6,8,5],upgrade_item='赠品.新手锻造宝石',upgrade_cost=1,upgrade_source=src('systems.tsv',16),upgrade_third_chance_source='【平衡】样本仅见成功一次',rune_bonus=2,vip_bonus=.1)])
+save('monsters',[row('mantis',src('systems.tsv',28),name='螳螂',level=3,sprite=5119,hp=132,attack=26,defense=12,skills=['普攻'],xp=7,drops={'宠物诱饵':1},stats_source=B)])
+save('pets',[row('pig',src('npc_roster.tsv',20),name='跳跳猪',sprite=117,palette='【待核】'),row('mantis',B,name='螳螂',sprite=5119,palette='')])
+save('shops',[row('local',B,name='杂货',item='高级精灵球',currency='银币',price=12),row('mall',B,name='商城',item='符文(攻击)',currency='元宝',price=10)])
+save('commerce',[row('small',B,credit=60,bonus=0,vip_at=60),row('large',B,credit=300,bonus=30,vip_at=300)])
+save('mercenaries',[])
+save('shortcuts',[row(k,src('systems.tsv',line),label=label) for k,label,line in [('91','当前任务',35),('112','工资卡',12),('94','每日活动',43),('33','补血',25),('35','挂机',25)]])
+save('broadcasts',[row(q['id'],q['source'],text=q['text']) for q in json.loads((S/'dialogue.json').read_text()) if '横幅' in q['speaker']])

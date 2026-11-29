@@ -1,0 +1,41 @@
+#!/usr/bin/env python3
+"""Run three decompilers on the exact archived JAR. Keep full bytecode for cross-checks."""
+from pathlib import Path
+import os
+import sys
+import subprocess
+from zipfile import ZipFile
+from concurrent.futures import ThreadPoolExecutor
+
+work = Path(__file__).resolve().parents[1]
+tools = work / '工具'
+jdk = Path(os.environ.get('JAVA_HOME', tools / 'jdk17'))
+jar = work.parent / '随手口袋.jar'
+out = work / 'decompiled'
+out.mkdir(exist_ok=True)
+env = dict(os.environ, JAVA_HOME=str(jdk), PATH=str(jdk/'bin')+os.pathsep+os.environ['PATH'])
+jobs = {
+    'cfr': [jdk/'bin/java','-Xmx2g','-jar',tools/'cfr-0.152.jar',jar,'--outputdir',out/'cfr','--caseinsensitivefs','false'],
+    'vineflower':[jdk/'bin/java','-Xmx2g','-jar',tools/'vineflower-1.12.0.jar','--folder',jar,out/'vineflower'],
+    'jadx':[tools/'jadx/bin/jadx','--no-res','--show-bad-code','-d',out/'jadx',jar],
+}
+def run(pair):
+    name, args = pair
+    (out/name).mkdir(exist_ok=True)
+    with (out/(name+'.log')).open('w') as log:
+        result = subprocess.run(args, stdout=log, stderr=subprocess.STDOUT, env=env)
+    count=len(list((out/name).rglob('*.java')))
+    print(name,'exit',result.returncode,'Java files',count,flush=True)
+    return count
+with ThreadPoolExecutor(max_workers=3) as pool:
+    counts=list(pool.map(run,jobs.items()))
+bytecode=out/'javap'
+bytecode.mkdir(exist_ok=True)
+with ZipFile(jar) as archive:
+    classes = sorted(n[:-6] for n in archive.namelist() if n.endswith('.class'))
+for cls in classes:
+    with (bytecode/(cls+'.txt')).open('w') as log:
+        subprocess.run([jdk/'bin/javap','-classpath',jar,'-c','-p','-s',cls],stdout=log,check=True)
+print('javap',len(classes))
+if not all(counts): raise SystemExit('Missing decompiler output; inspect logs')
+subprocess.run([sys.executable, work/"tools/report_decompilers.py"], check=True)
